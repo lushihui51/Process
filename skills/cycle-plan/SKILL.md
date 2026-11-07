@@ -68,6 +68,7 @@ The outline as a whole should ensure:
 - Every record, lesser decision and live site carried by the outcome is delivered or addressed by at least one task.
 - Every task contributes to the cycle's Goal.
 - Every change to `docs/vocabulary.md` the docket decides, a row added, changed or removed, goes in the first task that meets it, or in a task of its own if none does, through that task's Files and Details.
+- A repository without the record citation guard `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md` defines gets it, and the AGENTS.md line giving its command, in a task of this cycle.
 
 Talk about each decomposition you considered and did not propose, and your reasonings.
 

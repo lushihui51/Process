@@ -22,7 +22,7 @@
 
 **The old record.** The old record is marked Superseded by the record or records that replace it, or Deprecated when none does. A superseded or deprecated record stays in its folder with its Status pointer.
 
-**Live sites.** A live site is a line in code, AGENTS.md or docs/backlog.md that cites a record by number. It cites only an Active record, and a repointed site shows no history.
+**Live sites.** A live site is a line in code, AGENTS.md or docs/backlog.md that cites a record by number. It cites only an Active record, and a repointed site shows no history. The repository holds one test, the record citation guard, whose failure lists every live site that cites a record whose Status is not Active, with that Status; AGENTS.md gives the command that runs it.
 
 ## The record
 
@@ -30,7 +30,7 @@
 
 **Title.** A short noun phrase naming the option chosen and what it was chosen for.
 
-**Name.** `NNN-<slug>.md` in the type's folder, numbered from 001 in the type's own sequence; the slug is taken from the title.
+**Name.** `NNN-<slug>.md` in the type's folder, numbered from 001 in the type's own sequence, a new record one above the highest the folder has ever held on any branch, read after `git fetch`, never reused; the slug is taken from the title.
 
 **Status.** Status holds a state and record pointers, nothing else. The states are "Active"; "Superseded by" followed by the replacing record or records; and "Deprecated by" followed by the record that records the change of context that dropped the decision, or a few words on the cause when no record holds it.
 
@@ -50,11 +50,11 @@
 
 ## By type
 
-|  | ADR | PDR |
-| --- | --- | --- |
-| Records | A decision about how the app is built | A decision about what the app does for its user |
-| Reader | A future developer | A future product owner who knows the app as its user |
-| Lives in | `docs/adrs/`, titled "ADR NNN: noun phrase" | `docs/pdrs/`, titled "PDR NNN: noun phrase" |
+|                       | ADR                                                                                                                                                                             | PDR                                                                                    |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Records               | A decision about how the app is built                                                                                                                                           | A decision about what the app does for its user                                        |
+| Reader                | A future developer                                                                                                                                                              | A future product owner who knows the app as its user                                   |
+| Lives in              | `docs/adrs/`, titled "ADR NNN: noun phrase"                                                                                                                                     | `docs/pdrs/`, titled "PDR NNN: noun phrase"                                            |
 | Significance currency | Stored data that would need migrating, code beyond its own module that relies on it, dependencies to replace, and anything that would break silently if the reversal went wrong | A change in how the app is used, what purpose it serves, or what the user gets from it |
-| Forces in Context | Facts about the code, the data, the dependencies, and the PDRs whose behaviour it must deliver | Facts about how the app is used and what its user needs |
-| May cite | ADRs, and PDRs | PDRs only |
+| Forces in Context     | Facts about the code, the data, the dependencies, and the PDRs whose behaviour it must deliver                                                                                  | Facts about how the app is used and what its user needs                                |
+| May cite              | ADRs, and PDRs                                                                                                                                                                  | PDRs only                                                                              |

@@ -6,7 +6,7 @@
 
 **Who writes it.** A builder, in a task whose Files lists it, or an agent on the engineer's order. No decide, record or plan skill writes it.
 
-**Lifetime.** One file, titled "# Vocabulary", never numbered and never deleted.
+**Lifetime.** One file, titled "# Vocabulary", created by /initiate holding the title, the preamble and the table's header row and nothing else, never numbered and never deleted.
 
 **Layout.** The title line, a one-sentence preamble saying what the file gives, then one table, and nothing else: no section heading, no bullet, and no record number. A row is one line, so a grep on any word or name in it returns the whole row.
 

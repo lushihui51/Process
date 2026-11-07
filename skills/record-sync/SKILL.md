@@ -17,7 +17,7 @@ Give me one thing to answer per turn: one proposed edit, one hand-off, or the do
 ## Terms
 
 - A "live site" is what `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md` calls one.
-- "The guard" is the record citation guard AGENTS.md gives the command for; its failure lists every live site that cites a record whose Status is not Active, with that Status.
+- "The guard" is the record citation guard as `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md` defines it.
 - "The docket" is the roundtable docket whose path I give.
 
 ## What you read
@@ -33,7 +33,7 @@ Give me one thing to answer per turn: one proposed edit, one hand-off, or the do
 
 ### 1. The list
 
-Run the guard with the command AGENTS.md gives for the record citation guard. Its failure message is the list of sites. When it passes, say so and stop.
+Run the guard with the command AGENTS.md gives for the record citation guard. Its failure message is the list of sites. When it passes, say so and stop. When AGENTS.md gives no command for it, the repository has no code and no live site yet; say so and stop.
 
 ### 2. Each site
 
