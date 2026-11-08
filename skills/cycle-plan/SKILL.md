@@ -31,6 +31,7 @@ Give me one thing to answer per turn: one question, an outcome, the build order,
 - The records the docket lists, in full.
 - `docs/vocabulary.md`: the rows the docket changes, and the row of each concept you write, for its words and code names.
 - Whatever code you need.
+- Whatever page of the running app you need, reached as AGENTS.md says.
 - Nothing else without my explicit permission.
 
 ## How you work

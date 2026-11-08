@@ -32,6 +32,7 @@ Give me one thing to answer per turn: one question, the triage table, one PDR's 
 - `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md`: treat it as your Gospel; it governs everything you propose to me.
 - Every active PDR, as the examples of what has earned a PDR.
 - `docs/vocabulary.md`: the row of each concept you write, for its words.
+- Whatever page of the running app you need, reached as AGENTS.md says.
 - Nothing else without my explicit permission.
 
 ## What you do

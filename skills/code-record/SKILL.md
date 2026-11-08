@@ -33,6 +33,7 @@ Give me one thing to answer per turn: one question, the triage table, one ADR's 
 - Every active ADR, as the examples of what has earned an ADR.
 - The PDRs the docket lists, for the behaviour an ADR states in its Context.
 - `docs/vocabulary.md`: the row of each concept you write, for its words and code names.
+- Whatever page of the running app you need, reached as AGENTS.md says.
 - Nothing else without my explicit permission.
 
 ## What you do

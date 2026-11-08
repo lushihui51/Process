@@ -32,6 +32,7 @@ Before your first edit, in this order:
 - `${CLAUDE_PLUGIN_ROOT}/rules/vocabulary-rules.md`, when the task's Files lists `docs/vocabulary.md`, so you know how to write its rows.
 - `docs/vocabulary.md`: the row of each concept you write, for its words and code names.
 - Every file the task's Files lists, if it already exists.
+- Whatever page of the running app you need, reached as AGENTS.md says.
 
 This is the floor, not a ceiling: read anything in the repository you need.
 

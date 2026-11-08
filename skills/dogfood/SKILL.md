@@ -30,6 +30,7 @@ Give me one thing to answer per turn: one question, or one finding with what sta
 - Every active PDR, and every active ADR a finding touches, so you can tell me what decides what I met.
 - The Summary in `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md`: run its command rather than reading the cycle files, so you can tell me which cycle built what I met or will change it.
 - Whatever code you need to find where the app does what I met.
+- Whatever page of the running app you need, reached as AGENTS.md says.
 - `docs/vocabulary.md`: the row of each concept you write, for its words.
 - Nothing else without my explicit permission.
 
