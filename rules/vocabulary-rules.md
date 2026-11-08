@@ -4,7 +4,7 @@
 
 **Who reads it.** An agent, to find the word for a concept or the concept behind a word, by grepping a quoted word or a backticked name. The product owner, through the Concept and User reads columns. The engineer, to check a screen's words in review.
 
-**Who writes it.** A builder, in a task whose Files lists it, or an agent on the engineer's order. No decide, record or plan skill writes it.
+**Who writes it.** A builder, in a task whose Files lists it, or an agent on the human's order. No decide, record or plan skill writes it.
 
 **Lifetime.** One file, titled "# Vocabulary", created by /initiate holding the title, the preamble and the table's header row and nothing else, never numbered and never deleted.
 

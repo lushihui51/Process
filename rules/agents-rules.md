@@ -6,11 +6,11 @@
 
 **Location.** One file, `AGENTS.md`, at the repository root, and none in any subdirectory.
 
-**Birth.** /initiate creates the file before any other skill runs, with the four headers, the standing lines, and under Project what the product is and who its users are; it is never deleted.
+**Birth.** /initiate creates the file before any other skill runs, with the four headers, the standing lines, and under Project what the product is, who its users are, and a drawing's screen size; it is never deleted.
 
 **Sections.** Four, fixed, in this order, each a header with bullets under it and nothing else. An empty section keeps its header.
 
-- Project: where things live, what the product is, and who the product's users are.
+- Project: where things live, what the product is, who the product's users are, and a drawing's screen size.
 - Commands: the commands an agent cannot guess.
 - Hard rules: the acts never done or always done; an agent who would break one stops and asks.
 - Conventions: the default judgment calls, an agent who departs from one says so and why.
@@ -18,14 +18,14 @@
 **Standing lines.** Every repository's AGENTS.md holds these lines, the first under Project and the rest under Hard rules, each with the Reason given here unless a record of the repository decides it, in which case the Reason names the record.
 
 - The `process` plugin holds the skills and the rules for every file an agent writes under docs/, for comments in code, and for this file.
-- Never write under docs/ beyond what the running skill lists or the engineer orders.
+- Never write under docs/ beyond what the running skill lists or the human orders.
   - Reason: every docs/ file records the human's decision
-- Raise a finding that must outlive the session to the engineer; never fix it in passing.
-  - Reason: a lasting decision needs the engineer's approval
-- Treat an explicit order from the engineer as overriding a rule for that one act: name the rule, show the old and new text of each edit, act after confirmation, and leave the rule as written.
-- After the engineer orders "auto mode", follow a skill's steps without waiting, show each proposal and take the recommended one as approved, and stop only where it has nothing to recommend.
+- Raise a finding that must outlive the session to the human; never fix it in passing.
+  - Reason: a lasting decision needs the human's approval
+- Treat an explicit order from the human as overriding a rule for that one act: name the rule, show the old and new text of each edit, act after confirmation, and leave the rule as written.
+- After the human orders "auto mode", follow a skill's steps without waiting, show each proposal and take the recommended one as approved, and stop only where it has nothing to recommend.
   - Reason: one standing approval, given once a conversation
-- Never mark deferred work in code; raise it to the engineer as a question for docs/backlog.md.
+- Never mark deferred work in code; raise it to the human as a question for docs/backlog.md.
   - Reason: the backlog is a kept question's one home
 - Name code by file and symbol, never by line number, in every file you write.
   - Reason: a line number changes with the next commit
