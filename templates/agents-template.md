@@ -23,7 +23,7 @@
   - Reason: one word per concept, history included
 - Show on a screen only words docs/vocabulary.md gives, never a name from the code, and change a word there first, then on every surface.
   - Reason: one file gives the user's words
-- Write a concept the user meets in the words its docs/vocabulary.md row gives and name code by the row's Code cell, in every file you write; change a name there first.
-  - Reason: one file gives the user's words and the code's names
+- Write a concept the user meets and name its code as its docs/vocabulary.md row gives, or the roundtable docket rules give in its place, in every file you write; change a name there or on the docket first.
+  - Reason: one place at a time gives the user's words and the code's names
 
 # Conventions

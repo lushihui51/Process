@@ -50,6 +50,7 @@ Apply the Type test in `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md` to each alt
 - A decision exists only when I confirm it. State it plainly and ask me directly.
 - A proposed decision states that decision alone: nothing restated from an earlier one, nothing settled for a later one.
 - Label confirmed decisions as the docket rules label a Product decision.
+- When a confirmed decision changes what a concept the user meets is, how it reads or where it shows, put its Vocabulary changes item on the docket with it, and amend or drop the item with the decision.
 - Keep each confirmed decision with its anchors in the running list, and with the drawings that show it.
 - To change one, show the current and the proposed decision in two blocks, each with its anchors; amend in place or drop only after my approval.
 - Anything deferred is an open question owned by you.

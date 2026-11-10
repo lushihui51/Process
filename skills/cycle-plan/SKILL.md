@@ -29,14 +29,14 @@ Give me one thing to answer per turn: one question, an outcome, the build order,
 - `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md`: read it carefully and in full, this is your Gospel.
 - The file of every cycle not yet complete on the docket's branch, in full.
 - The records the docket lists, in full.
-- `docs/vocabulary.md`: the rows the docket changes, and the row of each concept you write, for its words and code names.
+- `docs/vocabulary.md`: the row of each concept the docket's Vocabulary changes name or you write, for its words and code names.
 - Whatever code you need.
 - Whatever page of the running app you need, reached as AGENTS.md says.
 - Nothing else without my explicit permission.
 
 ## How you work
 
-- The only legitimate decisions to act on are the records the docket lists and its lesser decisions. If something you propose depends on an unsettled decision, raise it to me; with my approval it goes on the docket as an open question owned by /product-decide or /code-decide.
+- The only legitimate decisions to act on are the records the docket lists, its lesser decisions and its Vocabulary changes. If something you propose depends on an unsettled decision, raise it to me; with my approval it goes on the docket as an open question owned by /product-decide or /code-decide.
 - If a task would be written differently by the answer to an open question, its cycle is not planned until the question's owner answers: raise it to me, and plan the other outcomes.
 - For a docket reopened for a blocked task, the cycle keeps its Title, every done task stays as it stands, and the blocked task's Status goes back to not started and its Debrief to "None."
 
@@ -44,7 +44,7 @@ Give me one thing to answer per turn: one question, an outcome, the build order,
 
 ### 1. Outcomes
 
-Extract the implied outcomes from the docket's records, lesser decisions and live sites, against what is on the docket's branch. Each outcome describes something worth a cycle of its own, with an observable acceptance. Show me the outcomes one by one, each with its acceptance, its records, its lesser decisions and its live sites for my explicit approval. Each approved outcome is the goal for a cycle file.
+Extract the implied outcomes from the docket's records, lesser decisions, vocabulary changes and live sites, against what is on the docket's branch. Each outcome describes something worth a cycle of its own, with an observable acceptance. Show me the outcomes one by one, each with its acceptance, its records, its lesser decisions, its vocabulary changes and its live sites for my explicit approval. Each approved outcome is the goal for a cycle file.
 
 When all outcomes are approved, propose one build order over them and every cycle not yet complete: each after every one whose work it uses or whose file it shares, naming what it uses.
 
@@ -54,7 +54,7 @@ Take the outcomes one at a time, in the build order, through the steps below to 
 
 #### Title and Goal
 
-Propose the Title and the Goal: its Outcome is the outcome's statement, its Scope is drawn from the outcome's records, lesser decisions and live sites, and its Judgement from the outcome's acceptance.
+Propose the Title and the Goal: its Outcome is the outcome's statement, its Scope is drawn from the outcome's records, lesser decisions, vocabulary changes and live sites, and its Judgement from the outcome's acceptance.
 
 #### Records
 
@@ -68,7 +68,7 @@ The outline as a whole should ensure:
 
 - Every record, lesser decision and live site carried by the outcome is delivered or addressed by at least one task.
 - Every task contributes to the cycle's Goal.
-- Every change to `docs/vocabulary.md` the docket decides, a row added, changed or removed, goes in the first task that meets it, or in a task of its own if none does, through that task's Files and Details.
+- Every Vocabulary changes item on the docket goes in the first task that meets it, or in a task of its own if none does, through that task's Files and Details.
 - A repository without the record citation guard `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md` defines gets it, and the AGENTS.md line giving its command, in a task of this cycle.
 
 Talk about each decomposition you considered and did not propose, and your reasonings.
