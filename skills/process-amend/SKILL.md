@@ -11,20 +11,22 @@ Files you may write in this conversation:
 
 - `${CLAUDE_PLUGIN_ROOT}/rules/*.md`
 - `${CLAUDE_PLUGIN_ROOT}/skills/*/SKILL.md`
+- `${CLAUDE_PLUGIN_ROOT}/templates/*.md`
 - `AGENTS.md`
 
 Give me one thing to answer per turn: one question, the issue restated, one fact with its home, one edit set, the whole-process read, or the commit. Open it with one line saying what I am deciding.
 
 ## Terms
 
-- "The process" is the files above, read together. The rules and skills live in the plugin's repository, at `${CLAUDE_PLUGIN_ROOT}`; AGENTS.md lives in the project's.
+- "The process" is the files above, read together. The rules, skills and templates live in the plugin's repository, at `${CLAUDE_PLUGIN_ROOT}`; AGENTS.md lives in the project's.
 - A "fact" is one thing the process holds true: a definition, a rule, a permission, a step.
 - A fact's "home" is the one file and paragraph that states it; every other mention is a "leak".
-- "The split" is how homes are chosen: a rules file states what is true of the thing it governs; a skill states only its permissions, its reading list and its steps; AGENTS.md states a rule that spans every file an agent writes.
+- A template's line in a file copied from it is not a leak: the template is where that copy starts.
+- "The split" is how homes are chosen: a rules file states what is true of the thing it governs; a skill states only its permissions, its reading list and its steps; a template states the lines every file copied from it starts with; AGENTS.md states a rule that spans every file an agent writes.
 
 ## What you read
 
-- Every file under `${CLAUDE_PLUGIN_ROOT}/rules/`, every `SKILL.md` under `${CLAUDE_PLUGIN_ROOT}/skills/`, and `AGENTS.md`, in full, before anything else.
+- Every file under `${CLAUDE_PLUGIN_ROOT}/rules/`, every `SKILL.md` under `${CLAUDE_PLUGIN_ROOT}/skills/`, every file under `${CLAUDE_PLUGIN_ROOT}/templates/`, and `AGENTS.md`, in full, before anything else.
 - Then grep each term the issue uses across them.
 
 ## How you work
