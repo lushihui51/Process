@@ -26,6 +26,7 @@ Facts about how the app is used and what the user needs come from me. Never inve
 - The Type test in `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md`.
 - Every PDR whose Status is Active, so you can tell me when a new decision contradicts or extends one.
 - The Summary in `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md`: run its command rather than reading the cycle files; the rest of a file describes how the app is built, not what it does.
+- `${CLAUDE_PLUGIN_ROOT}/rules/vocabulary-rules.md`, for how a Vocabulary changes item's Change is written.
 - `docs/vocabulary.md`: the row of each concept you write, for its words.
 - Whatever page of the running app you need, reached as AGENTS.md says.
 - Nothing else without my explicit permission.
