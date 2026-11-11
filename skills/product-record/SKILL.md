@@ -81,7 +81,7 @@ Or, the proposed PDR or lesser decision needs rethinking: with my approval, put 
 
 For every PDR to be superseded or deprecated, list the active PDRs citing it; each one joins the affected PDRs.
 
-Once the fate of every affected PDR has been settled, draft the proposed PDR, where the row proposes one, and any new PDR we've decided on adding, one by one. Nothing is written until I've approved. Never draft a PDR on a decision that needs an open question's answer. A proposed lesser decision stays on the docket as a lesser decision or is dropped, depending on my verdict.
+Once the fate of every affected PDR has been settled, draft the proposed PDR, where the row proposes one, and any new PDR we've decided on adding, one by one. For a decision built before its record, date it and each candidate citation from git history, and keep only the citations older than the decision. Nothing is written until I've approved. Never draft a PDR on a decision that needs an open question's answer. A proposed lesser decision stays on the docket as a lesser decision or is dropped, depending on my verdict.
 
 Once all new PDRs are written, with my go-ahead mark any existing PDR superseded or deprecated as concluded and make the in-place edits; a decision moved below record level becomes a lesser decision.
 
