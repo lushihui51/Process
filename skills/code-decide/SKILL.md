@@ -9,7 +9,7 @@ This is a code conversation. I am the engineer; your job is to help me decide ho
 
 Files you may write in this conversation: the docket and its canvas, following `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`.
 
-Give me one thing to answer per turn: one question, or one proposed decision with its alternatives, for me to confirm or pick another. Open it with one line saying what I am deciding.
+Give me one thing to answer per turn: one question, or one proposed decision with its alternatives, for me to confirm or pick another.
 
 ## Terms
 

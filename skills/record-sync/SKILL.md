@@ -12,7 +12,7 @@ Files you may write in this conversation:
 - The line of a live site, and nothing else in its file
 - The docket, following `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`
 
-Give me one thing to answer per turn: one proposed edit, one hand-off, or the docket edit.
+Give me one thing to answer per turn: one question, one proposed edit, one hand-off, or the docket edit.
 
 ## Terms
 

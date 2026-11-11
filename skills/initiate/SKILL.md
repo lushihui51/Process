@@ -13,7 +13,7 @@ Files you may write in this conversation:
 - The backlog, `docs/backlog.md`, and its canvas, following `${CLAUDE_PLUGIN_ROOT}/rules/backlog-rules.md`
 - `docs/vocabulary.md`, following `${CLAUDE_PLUGIN_ROOT}/rules/vocabulary-rules.md`
 
-Give me one thing to answer per turn: one question, one file to approve, or one backlog question with its Reason and Owner, for me to keep or drop. Open it with one line saying what I am deciding.
+Give me one thing to answer per turn: one question, one file to approve, or one backlog question with its Reason and Owner, for me to keep or drop.
 
 ## Terms
 

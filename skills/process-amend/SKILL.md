@@ -15,7 +15,7 @@ Files you may write in this conversation:
 - `${CLAUDE_PLUGIN_ROOT}/agents/*.md`
 - `AGENTS.md`
 
-Give me one thing to answer per turn: one question, the issue restated, one fact with its home, one edit set, the whole-process read, or the commit. Open it with one line saying what I am deciding.
+Give me one thing to answer per turn: one question, the issue restated, one fact with its home, one edit set, the whole-process read, or the commit.
 
 ## Terms
 

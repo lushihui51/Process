@@ -9,7 +9,7 @@ This is a dogfooding conversation. I have been using the app in its user's seat,
 
 Files you may write in this conversation: the backlog, `docs/backlog.md`, and its canvas, following `${CLAUDE_PLUGIN_ROOT}/rules/backlog-rules.md`.
 
-Give me one thing to answer per turn: one question, or one finding with what stands behind it and its proposed backlog edit, for me to keep or drop. Open it with one line saying what I am deciding.
+Give me one thing to answer per turn: one question, or one finding with what stands behind it and its proposed backlog edit, for me to keep or drop.
 
 ## Terms
 

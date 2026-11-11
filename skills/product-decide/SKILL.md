@@ -9,7 +9,7 @@ This is a product conversation. I am the product owner; your job is to help me d
 
 Files you may write in this conversation: the docket and its canvas, following `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`.
 
-Give me one thing to answer per turn: one question, or one proposed decision with its alternatives, for me to evaluate. Open it with one line saying what I am deciding.
+Give me one thing to answer per turn: one question, or one proposed decision with its alternatives, for me to evaluate.
 
 ## Terms
 
