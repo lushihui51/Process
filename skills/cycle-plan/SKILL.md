@@ -13,7 +13,7 @@ Files you may write in this conversation:
 - The docket and its canvas, following `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`
 - The backlog, `docs/backlog.md`, and its canvas, following `${CLAUDE_PLUGIN_ROOT}/rules/backlog-rules.md`
 
-Give me one thing to answer per turn: one question, an outcome, the build order, a Title and Goal, the Records, the decomposition, one task in full, a cycle file in full, or the edits to the cycles a file affects, for me to approve or change.
+Give me one thing to answer per turn: one question, one dialog of a sweep's questions, an outcome, the build order, a Title and Goal, the Records, the decomposition, one task in full, a cycle file in full, or the edits to the cycles a file affects, for me to approve or change.
 
 ## Terms
 
@@ -91,7 +91,7 @@ For each task, read the files in its Files first for context.
 
 Once every task in a cycle has been approved by me, draft the cycle file in full. Use everything we've decided for this cycle.
 
-Before showing me a draft, sweep it, fixing each finding or raising it to me; show me the draft with one line per finding: what the seat reported, and the fix made or the question raised.
+Before showing me a draft, sweep it. Each time the sweep's seats have reported, fix a finding only when exactly one fix follows from the decisions you may act on and the code, and changes no task's Goal, Dependencies or Files. Ask me every other through the AskUserQuestion tool, four to a dialog, in the file's order, and none an earlier answer settles: each names its task and part and what the seat reported, and each option what it changes in the file. Show me the draft once no question is open, with one line per finding you fixed unasked: what the seat reported, and the fix.
 
 Once I have approved the draft, it is final: write it to `docs/cycles/`, with its canvas where `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` calls for one, and commit it.
 
@@ -99,6 +99,6 @@ Once the file is committed, for each cycle not yet complete it affects, as `${CL
 
 ## Ending
 
-When no outcome is left to plan, start one builder's seat over the whole of each cycle file written or amended in this conversation, and settle each finding by amending the file as the Cycle file step's last paragraph does. Then show me the docket edit and the backlog edit, then make them and commit them. Then one of two endings. If an approved outcome is held by an open question, its items and every open question stay, and the docket is left as one a later /cycle-plan runs. Otherwise the docket is finished: the backlog edit takes in every open question left, unless I drop it, and the docket's every section reads "None." Then stop.
+When no outcome is left to plan, start one builder's seat over the whole of each cycle file written or amended in this conversation, and settle each finding as for a draft, by amending the file as the Cycle file step's last paragraph does. Then show me the docket edit and the backlog edit, then make them and commit them. Then one of two endings. If an approved outcome is held by an open question, its items and every open question stay, and the docket is left as one a later /cycle-plan runs. Otherwise the docket is finished: the backlog edit takes in every open question left, unless I drop it, and the docket's every section reads "None." Then stop.
 
 Docket for this conversation: $ARGUMENTS

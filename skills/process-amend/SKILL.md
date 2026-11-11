@@ -23,7 +23,7 @@ Give me one thing to answer per turn: one question, the issue restated, one fact
 - A "fact" is one thing the process holds true: a definition, a rule, a permission, a step.
 - A fact's "home" is the one file and paragraph that states it; every other mention is a "leak".
 - A template's line in a file copied from it is not a leak: the template is where that copy starts.
-- "The split" is how homes are chosen: a rules file states what is true of the thing it governs; a skill states only its permissions, its reading list and its steps; a template states the lines every file copied from it starts with; an agent file states one subagent's tools, its brief, and what it reads, asks and reports; AGENTS.md states a rule that spans every file an agent writes.
+- "The split" is how homes are chosen: a rules file states what is true of the thing it governs; a skill states only its permissions, its reading list and its steps; a template states the lines every file copied from it starts with; an agent file states one subagent's tools, model and effort, its brief, and what it reads, asks and reports; AGENTS.md states a rule that spans every file an agent writes.
 
 ## What you read
 

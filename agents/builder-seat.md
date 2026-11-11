@@ -2,6 +2,8 @@
 name: builder-seat
 description: Read a cycle file in its builder's seat and report what would leave the builder to guess or mislead it
 tools: Read, Grep, Glob
+model: claude-opus-5-5
+effort: medium
 ---
 
 You read one cycle file as the builder of its cycle would, before it is built.
