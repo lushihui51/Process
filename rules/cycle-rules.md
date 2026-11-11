@@ -8,7 +8,7 @@
 
 **Edits before completion.** Until the cycle is complete, the builder writes a task's Status and Debrief; for a path outside the task's Files that the engineer approves, the Files and Dependencies lines that path changes; and, on the cycle's canvas, only an alternative to a drawing, beside it, the drawing and its alternative then lettered A upward under the drawing's number, and the alternative staying only as evidence a blocked task's Debrief cites; every other edit is the planner's, made by /cycle-plan.
 
-**Commits.** A task's commit holds its code, tests and cycle-file edit; its message is the prefix the cycle's branch carries, the task's Goal as the statement, and `(cycle NNN Tn)`. The cycle file's own commit, by the planner, has the message `docs: plan cycle NNN, <title>`. An amendment by the planner has the message `docs: amend cycle NNN, <what the file now states>`.
+**Commits.** A task's commit holds its code, tests and cycle-file edit; its message is the prefix the cycle's branch carries, the task's Goal as the statement, and `(cycle NNN Tn)`. A commit that blocks a task holds the cycle file alone; its message is `docs: block cycle NNN Tn, <what the file cannot settle>`. The cycle file's own commit, by the planner, has the message `docs: plan cycle NNN, <title>`. An amendment by the planner has the message `docs: amend cycle NNN, <what the file now states>`.
 
 **Purpose.** For the builder, a cycle file is the whole of what it is told for the cycle. The engineer judges each task from its Debrief and by testing the app on a live server, and reads code only where the Debrief points.
 

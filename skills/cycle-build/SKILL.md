@@ -81,7 +81,7 @@ If I ask for changes instead: go through Build, Verify and Debrief again, and sa
 
 ### Blocking
 
-When you block, set Status to blocked and write the Debrief as the cycle rules define it for a blocked task. Show me the Debrief text. On my confirmation, revert this task's changes, then commit the cycle file alone. What earlier tasks built is committed and stays.
+When you block, set Status to blocked and write the Debrief as the cycle rules define it for a blocked task. Show me the Debrief text. On my confirmation, revert this task's changes, then commit as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines a commit that blocks a task. What earlier tasks built is committed and stays.
 
 ## Ending
 
