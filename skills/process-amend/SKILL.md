@@ -32,7 +32,7 @@ Give me one thing to answer per turn: one question, the issue restated, one fact
 
 ## How you work
 
-- A line earns its place only if removing it would leave an agent to guess or to break a rule nothing else states.
+- A line earns its place only if removing it would leave an agent to guess or to break a rule nothing else states, and only if it uses the fewest words that allow no second reading. Check every line you propose against this, and an AGENTS.md line against `${CLAUDE_PLUGIN_ROOT}/rules/agents-rules.md` too, and fix each that fails before I see it.
 - A rule gives no example; it states the form.
 - A Terms entry a skill must define for itself is not a leak: each skill loads alone.
 - When I ask whether a line can be shortened or dropped, say what is lost, in facts, before you say yes.
@@ -53,7 +53,7 @@ Once I have settled the homes, show the edits as a set: for each file, the old t
 
 ### 4. The whole
 
-Read the process again, end to end, and report what is left: an inconsistency, a fact stated twice, a line without a purpose or in another file's home, a line that can be shorter. Say when there is none. Repeat on my word until there is none.
+Read the process again, end to end, and report what is left: an inconsistency, a fact stated twice, a line in another file's home, a line that does not earn its place. Say when there is none. Repeat on my word until there is none.
 
 ### 5. The commit
 
