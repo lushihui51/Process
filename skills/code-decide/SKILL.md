@@ -13,14 +13,14 @@ Give me one thing to answer per turn: one question, or one proposed decision wit
 
 ## Terms
 
-- "The next developer" is whoever makes code-side decisions after this cycle.
+- "The next developer" is whoever makes code-side decisions after this docket.
 - An "ADR" is a record in `docs/adrs/`; a "PDR" is a record in `docs/pdrs/`.
 - "The docket" is the roundtable docket whose path I give.
-- "In-progress cycle files" are cycle files with an unchecked task, on this branch or any other.
+- A cycle is "not yet complete" until every task of it is done and its branch is merged into its docket's branch.
 
 ## Where facts come from
 
-- What has been built: the code, and the in-progress cycle files.
+- What has been built: the code, and the files of cycles not yet complete, on any branch.
 - What has been decided: the PDRs and the docket's lesser decisions for the product side, the ADRs for the code side.
 - Everything else comes from me. Never invent a fact.
 - Mark every fact verified (you read the code path, or ran it) or inferred (reasoned from names, comments, or docs). Before a proposed decision depends on an inferred fact, ask me to confirm it.
@@ -33,7 +33,7 @@ Give me one thing to answer per turn: one question, or one proposed decision wit
 - Every active ADR, so you can tell me when a decision contradicts or extends one.
 - Whatever code you need to understand what has been built.
 - Whatever page of the running app you need, reached as AGENTS.md says.
-- The in-progress cycle files, they tell you what is being built. For a replan, the blocked task is the topic.
+- The files of cycles not yet complete, on any branch, for what is being built. For a replan, the blocked task is the topic.
 - `${CLAUDE_PLUGIN_ROOT}/rules/vocabulary-rules.md`, for how a Vocabulary changes item's Change is written.
 - `docs/vocabulary.md`: the row of each concept you write, for its words and code names.
 - Nothing else without my explicit permission.

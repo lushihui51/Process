@@ -2,7 +2,7 @@
 
 **Reader.** A record is written for a reader who has read AGENTS.md, GLOBAL-AGENTS.md and no other record; the table at the end says who that reader is for each type.
 
-**Type.** The test is applied to each rejected alternative on its own: if that alternative were built perfectly, could a person using the app tell the difference? Yes marks a PDR candidate, no marks an ADR candidate. Only differences the alternative cannot avoid count. Whether a candidate earns a record is a separate judgment.
+**Type.** The test is applied to each rejected alternative on its own: if that alternative were built perfectly, could a person using the app tell the difference? Yes marks a PDR candidate, no marks an ADR candidate. Only differences the alternative cannot avoid count. Whether a candidate earns a record is a separate judgement.
 
 **Significance.** Significance is measured by cost of change, in a currency per type; the table at the end gives each. No hard threshold is set.
 
@@ -16,7 +16,7 @@
 
 ## Supersession
 
-**All or nothing.** A record is only ever fully active, fully superseded or fully deprecated. A later record that changes any part of its Decision, or makes one decision with it by Grouping, restates the whole decision and supersedes it; one that does neither leaves it untouched. A rename changes a Decision only when the concept renamed changes too. A record that has not reached main is edited in place instead of superseded.
+**All or nothing.** A record is only ever fully active, fully superseded or fully deprecated. A later record that changes any part of its Decision, or makes one decision with it by Grouping, restates the whole decision and supersedes it; one that does neither leaves it untouched. A rename changes a Decision only when the concept renamed changes too. Once on main, a record is never edited again but to mark its Status superseded or deprecated; until then it is edited in place instead of superseded.
 
 **The replacing record.** When a record is superseded, what replaces it is triaged as a new decision. It becomes one record, several records, or no record. Significance is judged on the decision as it now stands, never on the size of the change. A superseding record states what was replaced and why.
 

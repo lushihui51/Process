@@ -38,7 +38,7 @@ This is the floor, not a ceiling: read anything in the repository you need.
 
 ## Before you start
 
-Check these six things, and if any fails, stop with the reason and touch nothing:
+Check these, and if any fails, stop with the reason and touch nothing:
 
 - The checkout is on the cycle's branch, as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` names it, and it holds every commit of the docket's branch.
 - Every cycle the file's Waits for line names is complete and delivers each interface the line names for it.

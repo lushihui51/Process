@@ -6,7 +6,7 @@
 
 **Readers.** A cycle file is written for the builder of its cycle: an agent that has read AGENTS.md and GLOBAL-AGENTS.md, can read anything in the repository, and has not seen the planning conversation or the docket. A cycle file is read as a whole by the engineer first to approve it before it's built, and is read one task at a time to supervise each building session. /product-decide and /dogfood read only its Summary.
 
-**Edits before completion.** Until the cycle is complete, the builder writes a task's Status and Debrief; for a path outside the task's Files that the engineer approves, the Files and Dependencies lines that path changes; and, on the cycle's canvas, only an alternative to a drawing, beside it, the drawing and its alternative then lettered A upward under the drawing's number, and the alternative staying only as evidence a blocked task's Debrief cites; every other edit is the planner's, made by /cycle-plan.
+**Edits before completion.** Until the cycle is complete, the builder writes a task's Status and Debrief; for a path outside the task's Files that the engineer approves, the Files and Dependencies lines that path changes; and, on the cycle's canvas, only an alternative to a drawing, beside it, lettered A upward under the drawing's number, and staying only as evidence a blocked task's Debrief cites; every other edit is the planner's, made by /cycle-plan.
 
 **Commits.** A task's commit holds its code, tests and cycle-file edit; its message is the prefix the cycle's branch carries, the task's Goal as the statement, and `(cycle NNN Tn)`. A commit that blocks a task holds the cycle file alone; its message is `docs: block cycle NNN Tn, <what the file cannot settle>`. The cycle file's own commit, by the planner, has the message `docs: plan cycle NNN, <title>`. An amendment by the planner has the message `docs: amend cycle NNN, <what the file now states>`.
 
@@ -23,6 +23,8 @@ A task is built only when its Status is done, and a cycle's Outcome holds only f
 ## The cycle
 
 **Sections.** Title; Goal, the cycle's outcome, scope and judgement; Records, the records the builder reads before building; Tasks. In that order. Every section appears; one with nothing to hold reads "None."
+
+**Layout.** The title line is `# NNN — <phrase>`, and each other section is a `##` heading bearing its name. Each paragraph of the cycle's Goal opens with its label and a colon. A task's heading is `### Tn — <phrase>`, and each of its parts is its name in bold on a line of its own, its content below it. An item given a line of its own is a bullet, and every paragraph stands on one line.
 
 **Title.** A number, one above the highest `docs/cycles/` has ever held on any branch, read after `git fetch`, never reused, and a noun phrase of two to five words naming the thing the cycle changes, never what becomes true of it. The file is docs/cycles/NNN-<slug>.md; the slug is the phrase in lowercase ASCII words joined by hyphens.
 
@@ -56,7 +58,7 @@ A task is built only when its Status is done, and a cycle's Outcome holds only f
 
 **Out of scope.** What a builder would be tempted to add here and must not, one line each, with where it belongs: another task by number, a later cycle, an unsettled decision, or never.
 
-**Done when.** One line per criterion, each checkable by the builder alone and each yielding evidence for the Debrief: a command and its exact expected output, a test by name that must pass, or a behaviour to observe and where. Never a judgement such as "works correctly". Never a check AGENTS.md already requires of every commit. The last task's Done when carries the cycle's judgement.
+**Done when.** One line per criterion, each checkable by the builder alone and each yielding evidence for the Debrief: a command and its exact expected output, a test by name that must pass, or a behaviour to observe and where. Never a criterion whose truth is an opinion. Never a check AGENTS.md already requires of every commit. The last task's Done when carries the cycle's judgement.
 
 **Debrief.** Written by the builder, in the file, when the task is done or blocked. Done: the evidence for each Done-when criterion, in order; every departure from guidance in the Details; and what in the code the engineer should read, if anything, and why. Blocked: what was attempted, what was found, and why the file cannot settle it. Never restate the task.
 

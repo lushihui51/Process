@@ -1,6 +1,6 @@
 # AGENTS.md and GLOBAL-AGENTS.md rules
 
-**Purpose.** AGENTS.md tells an agent what it must know to work in its repository that no tool enforces, and GLOBAL-AGENTS.md what it must know in every repository; no line of one restates the other.
+**Purpose.** AGENTS.md tells an agent what it must know to work in its repository, and GLOBAL-AGENTS.md what it must know in every repository; no line of one restates the other.
 
 **Readers.** An agent reads AGENTS.md at the start of every session and inside every subagent but Claude Code's Explore and Plan, which never load it, before any other file. Hooks print GLOBAL-AGENTS.md into every session and every subagent.
 
@@ -13,7 +13,7 @@
 - Project: where things live, what the product is, who the product's users are, and a drawing's screen size.
 - Commands: the commands an agent cannot guess.
 - Hard rules: the acts never done or always done; an agent who would break one stops and asks.
-- Conventions: the default judgment calls, an agent who departs from one says so and why.
+- Conventions: the default judgement calls; an agent who departs from one says so and why.
 
 **Line.** One bullet is a statement and two optional sub-lines under it, `Reason:` and `Guard:`.
 

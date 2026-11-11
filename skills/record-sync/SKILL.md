@@ -17,7 +17,6 @@ Give me one thing to answer per turn: one question, one proposed edit, one hand-
 ## Terms
 
 - A "live site" is what `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md` calls one.
-- "The guard" is the record citation guard as `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md` defines it.
 - "The docket" is the roundtable docket whose path I give.
 
 ## What you read
@@ -25,7 +24,7 @@ Give me one thing to answer per turn: one question, one proposed edit, one hand-
 - `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`, then the docket in full, before anything else.
 - `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md`, for what a live site is and what Status holds.
 - `${CLAUDE_PLUGIN_ROOT}/rules/comment-rules.md`, `${CLAUDE_PLUGIN_ROOT}/rules/agents-rules.md` and `${CLAUDE_PLUGIN_ROOT}/rules/backlog-rules.md`, for the form a citation takes in each kind of file.
-- For each site the guard lists: the record it cites, every record that record's Status names, each in full, and the code or line at the site.
+- For each site the record citation guard lists: the record it cites, every record that record's Status names, each in full, and the code or line at the site.
 - `docs/vocabulary.md`: the row of each concept you write, for its words and code names.
 - Nothing else without my explicit permission.
 
@@ -33,11 +32,11 @@ Give me one thing to answer per turn: one question, one proposed edit, one hand-
 
 ### 1. The list
 
-Run the guard with the command AGENTS.md gives for the record citation guard. Its failure message is the list of sites. When it passes, say so and stop. When AGENTS.md gives no command for it, the repository has no code and no live site yet; say so and stop.
+Run the record citation guard with the command AGENTS.md gives. Its failure message is the list of sites. When it passes, say so and stop. When AGENTS.md gives no command for it, the repository has no code and no live site yet; say so and stop.
 
 ### 2. Each site
 
-Take the sites one at a time, in the guard's order. Read what the site cites, what replaces it, and the code or line at the site, and sort the site into one of three:
+Take the sites one at a time, in the record citation guard's order. Read what the site cites, what replaces it, and the code or line at the site, and sort the site into one of three:
 
 - A swap. One record replaces the cited one, and what the site says and what its code does hold under it unchanged. Replace the number yourself and move on.
 - A proposal. The line alone settles it, but how is not obvious: the cited record is superseded by several records, or deprecated, or the replacing record changes what the line says. Propose the edit, old text and new text with the reason, and make it once I confirm. A pointer with no record to point at goes, and the line keeps its reason in its own words, as the rules for its file require.
@@ -47,7 +46,7 @@ If a site's fate depends on a decision no record and no docket item settles, rai
 
 ### 3. The check
 
-Run the guard again. Every site it still lists is on the docket's Live sites, and no other.
+Run the record citation guard again. Every site it still lists is on the docket's Live sites, and no other.
 
 ## Ending
 

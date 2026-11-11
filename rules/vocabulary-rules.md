@@ -12,7 +12,7 @@
 
 **Table.** The columns Area, Concept, User reads, Where, Code, in that order. One row per concept as the user meets it. Rows of one Area stand together. A concept the user never meets reads "—" in User reads and Where, and stands in the file for its code names.
 
-**Concept.** Written in the user-facing vocabulary, with the verbs as the file assigns them: never "create" for a button that reads "Add", never "add" for one that reads "New".
+**Concept.** Written in the user-facing vocabulary, an act named by the verb its User reads gives.
 
 **User reads.** The words as the screen shows them, in double quotes, several joined by "; ". A part that varies is a placeholder in angle brackets naming what fills it, as `<name>`, capitalised where it opens a sentence, as `<Thing>`; a count is N. A value only heard, as an accessible name, carries ", spoken" after it; when every value in a row is only heard, the Concept carries it instead. Where the screen shows the user's own data rather than a word, User reads describes it unquoted, and may follow it with one quoted example after "as".
 
