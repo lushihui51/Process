@@ -1,27 +1,25 @@
-# AGENTS.md rules
+# AGENTS.md and GLOBAL-AGENTS.md rules
 
-**Purpose.** AGENTS.md tells an agent what it must know to work in this repository that no tool enforces.
+**Purpose.** AGENTS.md tells an agent what it must know to work in its repository that no tool enforces, and GLOBAL-AGENTS.md what it must know in every repository; no line of one restates the other.
 
-**Readers.** An agent reads it at the start of every session and inside every subagent but Claude Code's Explore and Plan, which never load it, before any other file.
+**Readers.** An agent reads AGENTS.md at the start of every session and inside every subagent but Claude Code's Explore and Plan, which never load it, before any other file. Hooks print GLOBAL-AGENTS.md into every session and every subagent.
 
-**Location.** One file, `AGENTS.md`, at the repository root, and none in any subdirectory.
+**Location.** One file, `AGENTS.md`, at the repository root, and none in any subdirectory. One file, `hooks/GLOBAL-AGENTS.md`, in the plugin; its name is never AGENTS.md, so no harness loads it a second time.
 
-**Birth.** /initiate creates the file before any other skill runs, as a copy of the template with what the product is, who its users are, and a drawing's screen size added under Project; it is never deleted.
+**Birth.** /initiate creates AGENTS.md before any other skill runs, holding the four section headers and, under Project, what the product is, who its users are, and a drawing's screen size; it is never deleted.
 
-**Sections.** Four, fixed, in this order, each a header with bullets under it and nothing else. An empty section keeps its header.
+**Sections.** Four, fixed, in this order, each a header with bullets under it and nothing else. An empty section keeps its header. GLOBAL-AGENTS.md holds them under the title line `# GLOBAL-AGENTS.md`.
 
 - Project: where things live, what the product is, who the product's users are, and a drawing's screen size.
 - Commands: the commands an agent cannot guess.
 - Hard rules: the acts never done or always done; an agent who would break one stops and asks.
 - Conventions: the default judgment calls, an agent who departs from one says so and why.
 
-**Template.** `templates/agents-template.md` in the plugin is the AGENTS.md every repository starts from, written by these rules. Each of its lines stays, word for word, in a repository's AGENTS.md, its Reason naming the repository's record where one decides it. Its name is never AGENTS.md, so no harness loads it as instructions.
-
 **Line.** One bullet is a statement and two optional sub-lines under it, `Reason:` and `Guard:`.
 
 **Statement.** The facts or rules about one topic, in one sentence that states them unambiguously in about 200 characters; split a longer one into its facts, or cut it. A rule is an imperative. Present tense. Name a thing by the stablest handle that still identifies it: a command, a directory, a file, a symbol. Never a count, a date, a version, or any value the next commit can change. Give no mechanism or example; they live in the record the Reason names. Add no emphasis marker: a rule agents keep breaking gets a guard, not capitals.
 
-**Reason.** Names the records behind the line, as `ADR NNN` or `PDR NNN`. With no record, gives the reason in about 50 characters. With neither, exclude this sub-line.
+**Reason.** Names the records behind the line, as `ADR NNN` or `PDR NNN`; a GLOBAL-AGENTS.md line names none, since a record belongs to one repository. With no record, gives the reason in about 50 characters. With neither, exclude this sub-line.
 
 **Guard.** Names the test file that enforces the line and nothing else. With no test, exclude this sub-line.
 
@@ -29,6 +27,6 @@
 
 **Skills.** A line never restates what a skill says for an act an agent reaches only through that skill. An act an agent can reach with no skill loaded keeps its line even where a skill states the same rule.
 
-**Budget.** The file holds at most fifty lines, the template's lines counted. Once it is full, a line that enters names the line it displaces.
+**Budget.** AGENTS.md holds at most fifty lines, GLOBAL-AGENTS.md's lines counted. Once it is full, a line that enters names the line it displaces.
 
-**Changes.** Only the human starts a change; any agent edits the file on the human's order.
+**Changes.** Only the human starts a change to either file; any agent edits it on the human's order.

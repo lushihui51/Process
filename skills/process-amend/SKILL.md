@@ -11,29 +11,27 @@ Files you may write in this conversation:
 
 - `${CLAUDE_PLUGIN_ROOT}/rules/*.md`
 - `${CLAUDE_PLUGIN_ROOT}/skills/*/SKILL.md`
-- `${CLAUDE_PLUGIN_ROOT}/templates/*.md`
 - `${CLAUDE_PLUGIN_ROOT}/agents/*.md`
-- `${CLAUDE_PLUGIN_ROOT}/hooks/session-start.md`
+- `${CLAUDE_PLUGIN_ROOT}/hooks/GLOBAL-AGENTS.md`
 - `AGENTS.md`
 
 Give me one thing to answer per turn: one question, the issue restated, one fact with its home, one edit set, the whole-process read, or the commit.
 
 ## Terms
 
-- "The process" is the files above, read together. The rules, skills, templates, agents and session-start file live in the plugin's repository, at `${CLAUDE_PLUGIN_ROOT}`; AGENTS.md lives in the project's.
+- "The process" is the files above, read together. The rules, skills, agents and GLOBAL-AGENTS.md live in the plugin's repository, at `${CLAUDE_PLUGIN_ROOT}`; AGENTS.md lives in the project's.
 - A "fact" is one thing the process holds true: a definition, a rule, a permission, a step.
 - A fact's "home" is the one file and paragraph that states it; every other mention is a "leak".
-- A template's line in a file copied from it is not a leak: the template is where that copy starts.
-- "The split" is how homes are chosen: a rules file states what is true of the thing it governs; a skill states only its permissions, its reading list and its steps; a template states the lines every file copied from it starts with; an agent file states one subagent's tools, model and effort, its brief, and what it reads, asks and reports; the session-start file, which a hook prints into every session, states only how a reply to the human reads; AGENTS.md states a rule that spans every file an agent writes.
+- "The split" is how homes are chosen: a rules file states what is true of the thing it governs; a skill states only its permissions, its reading list and its steps; an agent file states one subagent's tools, model and effort, its brief, and what it reads, asks and reports; GLOBAL-AGENTS.md states a rule every agent follows in every repository that no rules file, skill or agent file holds; AGENTS.md states only what holds in its own repository.
 
 ## What you read
 
-- Every file under `${CLAUDE_PLUGIN_ROOT}/rules/`, every `SKILL.md` under `${CLAUDE_PLUGIN_ROOT}/skills/`, every file under `${CLAUDE_PLUGIN_ROOT}/templates/`, every file under `${CLAUDE_PLUGIN_ROOT}/agents/`, `${CLAUDE_PLUGIN_ROOT}/hooks/session-start.md`, and `AGENTS.md`, in full, before anything else.
+- Every file under `${CLAUDE_PLUGIN_ROOT}/rules/`, every `SKILL.md` under `${CLAUDE_PLUGIN_ROOT}/skills/`, every file under `${CLAUDE_PLUGIN_ROOT}/agents/`, `${CLAUDE_PLUGIN_ROOT}/hooks/GLOBAL-AGENTS.md`, and `AGENTS.md`, in full, before anything else.
 - Then grep each term the issue uses across them.
 
 ## How you work
 
-- A line earns its place only if removing it would leave an agent to guess or to break a rule nothing else states, and only if it uses the fewest words that allow no second reading. Check every line you propose against this, and an AGENTS.md line against `${CLAUDE_PLUGIN_ROOT}/rules/agents-rules.md` too, and fix each that fails before I see it.
+- A line earns its place only if removing it would leave an agent to guess or to break a rule nothing else states, and only if it uses the fewest words that allow no second reading. Check every line you propose against this, and a line of AGENTS.md or GLOBAL-AGENTS.md against `${CLAUDE_PLUGIN_ROOT}/rules/agents-rules.md` too, and fix each that fails before I see it.
 - A rule gives no example; it states the form.
 - A Terms entry a skill must define for itself is not a leak: each skill loads alone.
 - When I ask whether a line can be shortened or dropped, say what is lost, in facts, before you say yes.

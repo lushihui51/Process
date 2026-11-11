@@ -26,4 +26,4 @@ Only for your scope:
 
 ## What you report
 
-One line per finding: its place, by task and part; what the builder would have to guess, or what the file says and what is so; and the evidence, by file and symbol or by drawing number. When there is none, "None." Report nothing else but the lines AGENTS.md asks for.
+One line per finding: its place, by task and part; what the builder would have to guess, or what the file says and what is so; and the evidence, by file and symbol or by drawing number. When there is none, "None." Report nothing else but the lines GLOBAL-AGENTS.md asks for.

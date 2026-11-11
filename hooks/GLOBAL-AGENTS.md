@@ -1,11 +1,15 @@
+# GLOBAL-AGENTS.md
+
 # Project
 
-- The `process` plugin holds the skills and the rules for every file an agent writes under docs/, for comments in code, and for this file.
+- The `process` plugin holds the skills and the rules for every file an agent writes under docs/, for comments in code, and for AGENTS.md.
+- README.md is for a human reader and self-contained; it never points at AGENTS.md or a record.
 
 # Commands
 
 # Hard rules
 
+- Open every reply that asks the human to decide with one line saying what is being decided.
 - Never write under docs/ beyond what the running skill lists or the human orders.
   - Reason: every docs/ file records the human's decision
 - Raise a finding that must outlive the session to the human; never fix it in passing.
@@ -15,7 +19,7 @@
   - Reason: an approval covers only the message that gives it
 - When auto mode reaches a skill's Ending or stops earlier, first list in plain words, least sure first, each close call or hard decision you took, the alternative it beat and why, or say none was.
   - Reason: the human reviews what auto mode approved
-- When you could not follow an instruction of this file or the `process` plugin as written, and neither settles the case, end that reply with one line for each: the instruction, the difficulty and what you did; pass on a subagent's lines the same way.
+- When you could not follow an instruction of AGENTS.md or the `process` plugin as written, and neither settles the case, end that reply with one line for each: the instruction, the difficulty and what you did; pass on a subagent's lines the same way.
   - Reason: each line is an issue for /process-amend
 - Never mark deferred work in code; raise it to the human as a question for docs/backlog.md.
   - Reason: the backlog is a kept question's one home
@@ -27,5 +31,7 @@
   - Reason: one file gives the user's words
 - Write a concept the user meets and name its code as its docs/vocabulary.md row gives, or the roundtable docket rules give in its place, in every file you write; change a name there or on the docket first.
   - Reason: one place at a time gives the user's words and the code's names
+- Stage with `git add -p` and commit only your task's hunks.
+  - Reason: a peer session may share this checkout
 
 # Conventions

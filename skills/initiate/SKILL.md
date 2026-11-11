@@ -28,7 +28,6 @@ Give me one thing to answer per turn: one question, one file to approve, or one 
 
 - The requirements document, in full, before anything else.
 - `${CLAUDE_PLUGIN_ROOT}/rules/agents-rules.md`, `${CLAUDE_PLUGIN_ROOT}/rules/backlog-rules.md` and `${CLAUDE_PLUGIN_ROOT}/rules/vocabulary-rules.md`, for what each file holds at its birth.
-- `${CLAUDE_PLUGIN_ROOT}/templates/agents-template.md`, the AGENTS.md you copy.
 - `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`, for how an open question is written.
 - The Type test in `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md`, for each question's Owner.
 - Whatever the repository already holds, for AGENTS.md's Project section.

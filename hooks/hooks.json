@@ -16,7 +16,17 @@
         "hooks": [
           {
             "type": "command",
-            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.md\""
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/hooks/GLOBAL-AGENTS.md\""
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -Rs '{hookSpecificOutput: {hookEventName: \"SubagentStart\", additionalContext: .}}' \"${CLAUDE_PLUGIN_ROOT}/hooks/GLOBAL-AGENTS.md\""
           }
         ]
       }

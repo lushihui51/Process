@@ -1,6 +1,6 @@
 # Record rules
 
-**Reader.** A record is written for a reader who has read AGENTS.md and no other record; the table at the end says who that reader is for each type.
+**Reader.** A record is written for a reader who has read AGENTS.md, GLOBAL-AGENTS.md and no other record; the table at the end says who that reader is for each type.
 
 **Type.** The test is applied to each rejected alternative on its own: if that alternative were built perfectly, could a person using the app tell the difference? Yes marks a PDR candidate, no marks an ADR candidate. Only differences the alternative cannot avoid count. Whether a candidate earns a record is a separate judgment.
 
