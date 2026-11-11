@@ -13,7 +13,7 @@ Files you may write in this conversation:
 - The docket and its canvas, following `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`
 - The backlog, `docs/backlog.md`, and its canvas, following `${CLAUDE_PLUGIN_ROOT}/rules/backlog-rules.md`
 
-Give me one thing to answer per turn: one question, one dialog of a sweep's questions, an outcome, the build order, a Title and Goal, the Records, the decomposition, one task in full, a cycle file in full, or the edits to the cycles a file affects, for me to approve or change.
+Give me one thing to answer per turn: one question, one dialog of a sweep's questions, the items already delivered, an outcome, the build order, a Title and Goal, the Records, the decomposition, one task in full, a cycle file in full, or the edits to the cycles a file affects, for me to approve or change.
 
 ## Terms
 
@@ -46,7 +46,7 @@ Give me one thing to answer per turn: one question, one dialog of a sweep's ques
 
 ### 1. Outcomes
 
-Extract the implied outcomes from the docket's records, lesser decisions, vocabulary changes and live sites, against what is on the docket's branch. Each outcome describes something worth a cycle of its own, with an observable acceptance. Show me the outcomes one by one, each with its acceptance, its records, its lesser decisions, its vocabulary changes and its live sites for my explicit approval. Each approved outcome is the goal for a cycle file.
+Extract the implied outcomes from the docket's records, lesser decisions, vocabulary changes and live sites, against what is on the docket's branch. Before any outcome, show me each of those the branch already delivers in full, with the files that deliver it; on my approval it belongs to no outcome. Each outcome describes something worth a cycle of its own, with an observable acceptance. Show me the outcomes one by one, each with its acceptance, its records, its lesser decisions, its vocabulary changes and its live sites for my explicit approval. Each approved outcome is the goal for a cycle file.
 
 When all outcomes are approved, propose one build order over them and every cycle not yet complete: each after every one whose work it uses or whose file it shares, naming what it uses.
 

@@ -12,7 +12,7 @@
 
 **Name.** docs/roundtable-dockets/NNN-YYYY-MM-DD.md, a number no docket in the folder holds on any branch, then the date. Title line: "# Roundtable docket NNN: YYYY-MM-DD".
 
-**Maintenance.** The docket is a working set, never a log. Every item has one skill that puts it in and one that takes it out, by absorbing it into a record or a cycle file or by deciding it; the table says which. Take an item out in the session that absorbs or decides it, never later. Only leave a line in when a skill yet to run for this docket needs it.
+**Maintenance.** The docket is a working set, never a log. Every item has one skill that puts it in and one that takes it out, by absorbing it into a record or a cycle file or by deciding it; the table says which. /cycle-plan also takes out, on the human's verdict, a lesser decision, vocabulary change, record or live site the docket's branch already delivers in full. Take an item out in the session that absorbs or decides it, never later. Only leave a line in when a skill yet to run for this docket needs it.
 
 **Ownership.** A decision belongs to the side that confirmed it, product or code, and is amended or dropped only by a skill of its side. Never touch an item you do not own, except to repoint or remove a reference in it to something your own act changed or took out, on the human's approval; disagreement with one is an open question.
 
