@@ -16,7 +16,7 @@
 
 ## Supersession
 
-**All or nothing.** A record is only ever fully active, fully superseded or fully deprecated. A later record that changes any part of its Decision, or makes one decision with it by Grouping, restates the whole decision and supersedes it; one that does neither leaves it untouched. A record that has not reached main is edited in place instead of superseded.
+**All or nothing.** A record is only ever fully active, fully superseded or fully deprecated. A later record that changes any part of its Decision, or makes one decision with it by Grouping, restates the whole decision and supersedes it; one that does neither leaves it untouched. A rename changes a Decision only when the concept renamed changes too. A record that has not reached main is edited in place instead of superseded.
 
 **The replacing record.** When a record is superseded, what replaces it is triaged as a new decision. It becomes one record, several records, or no record. Significance is judged on the decision as it now stands, never on the size of the change. A superseding record states what was replaced and why.
 

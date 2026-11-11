@@ -21,8 +21,8 @@
   - Reason: the backlog is a kept question's one home
 - Name code by file and symbol, never by line number, in every file you write.
   - Reason: a line number changes with the next commit
-- Carry a rename through every tracked file and path, quoted literals and generated files included; only an occurrence with a different meaning stays.
-  - Reason: one word per concept, history included
+- Carry a rename through every tracked file and path, quoted literals and generated files included, but a record on main; only an occurrence with a different meaning stays.
+  - Reason: one word per concept
 - Show on a screen only words docs/vocabulary.md gives, never a name from the code, and change a word there first, then on every surface.
   - Reason: one file gives the user's words
 - Write a concept the user meets and name its code as its docs/vocabulary.md row gives, or the roundtable docket rules give in its place, in every file you write; change a name there or on the docket first.
