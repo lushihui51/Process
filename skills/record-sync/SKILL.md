@@ -51,6 +51,6 @@ Run the guard again. Every site it still lists is on the docket's Live sites, an
 
 ## Ending
 
-Show me every edit you made and the docket edit, then make the docket edit. Then stop.
+Show me every edit you made and the docket edit, then make the docket edit and commit as the docket rules define. Then stop.
 
 Docket for this conversation: $ARGUMENTS

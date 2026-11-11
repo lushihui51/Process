@@ -8,6 +8,8 @@
 
 **Branch.** The human makes one branch from main for each docket, named `docket/` and the docket file's name without `.md`; every commit of the docket's skills is made on it, every cycle's branch merges into it, and the human merges it to main by pull request once every cycle planned from the docket is complete and judged together.
 
+**Commits.** Each of the six skills ends with one commit of everything it wrote and has not committed; its message is `docs: docket NNN, <what the commit's files now state>`.
+
 **Name.** docs/roundtable-dockets/NNN-YYYY-MM-DD.md, a number no docket in the folder holds on any branch, then the date. Title line: "# Roundtable docket NNN: YYYY-MM-DD".
 
 **Maintenance.** The docket is a working set, never a log. Every item has one skill that puts it in and one that takes it out, by absorbing it into a record or a cycle file or by deciding it; the table says which. Take an item out in the session that absorbs or decides it, never later. Only leave a line in when a skill yet to run for this docket needs it.

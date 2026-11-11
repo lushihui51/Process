@@ -87,6 +87,6 @@ Once all new PDRs are written, with my go-ahead mark any existing PDR superseded
 
 ## Ending
 
-When every row is settled, show me the docket edit, then make it. Then stop.
+When every row is settled, show me the docket edit, then make it and commit as the docket rules define. Then stop.
 
 Docket for this conversation: $ARGUMENTS

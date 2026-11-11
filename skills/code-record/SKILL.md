@@ -88,6 +88,6 @@ Once all new ADRs are written, with my go-ahead mark any existing ADR superseded
 
 ## Ending
 
-When every row is settled, show me the docket edit, then make it. Then stop.
+When every row is settled, show me the docket edit, then make it and commit as the docket rules define. Then stop.
 
 Docket for this conversation: $ARGUMENTS

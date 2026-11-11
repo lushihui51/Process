@@ -73,6 +73,6 @@ Apply the Type test in `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md` to each alt
 
 ## Ending
 
-When nothing on the topic is left to decide, say so and ask whether I have more. When I have none, show me the docket edit, then make it. Then stop.
+When nothing on the topic is left to decide, say so and ask whether I have more. When I have none, show me the docket edit, then make it and commit as the docket rules define. Then stop.
 
 Docket and topic for this conversation: $ARGUMENTS
