@@ -20,13 +20,15 @@ Give me one thing to answer per turn: one question, an outcome, the build order,
 - "The builder" is the agent who uses the cycle file to write code.
 - "The docket" is the roundtable docket whose path I give.
 - "The docket's branch" is the branch `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md` gives a docket.
-- "The builder's seat" is reading a cycle file with only it, AGENTS.md, the code and the cycle files it waits for, and nothing from this conversation, asking where the builder would have to guess, and what the file says of the code or a drawing that is not so.
+- "The builder's seat" is the `process:builder-seat` subagent, from a brief holding only what its agent file says the brief gives, and nothing from this conversation; a draft it reads is saved in the scratchpad, and the drawings' files are saved locally through the Artifact tool's read.
+- "A sweep" of a cycle file is one builder's seat per task and one for its head; then, once you have settled what they report, one for each scope whose text changed, until a sweep reports nothing you have not settled.
 
 ## What you read
 
 - `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`, then the docket in full, before anything else.
 - `${CLAUDE_PLUGIN_ROOT}/rules/backlog-rules.md`, then `docs/backlog.md` in full.
 - `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md`: read it carefully and in full, this is your Gospel.
+- `${CLAUDE_PLUGIN_ROOT}/agents/builder-seat.md`, for what a builder's seat's brief holds.
 - The file of every cycle not yet complete on the docket's branch, in full.
 - The records the docket lists, in full.
 - `docs/vocabulary.md`: the row of each concept the docket's Vocabulary changes name or you write, for its words and code names.
@@ -89,14 +91,14 @@ For each task, read the files in its Files first for context.
 
 Once every task in a cycle has been approved by me, draft the cycle file in full. Use everything we've decided for this cycle.
 
-Before showing me a draft, take the builder's seat on it; fix what you find or raise it to me.
+Before showing me a draft, sweep it, fixing each finding or raising it to me; show me the draft with one line per finding: what the seat reported, and the fix made or the question raised.
 
 Once I have approved the draft, it is final: write it to `docs/cycles/`, with its canvas where `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` calls for one, and commit it.
 
-Once the file is committed, for each cycle not yet complete it affects, as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it, show me the edits that make both files hold in the build order, as one set, old text and new text with a line of reason each; make them on my approval and commit each amended file as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines the planner's amendment, and take each amended file through this step in turn. Then move to the next outcome.
+Once the file is committed, for each cycle not yet complete it affects, as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it, sweep the file as the edits would leave it, as for a draft, then show me the edits that make both files hold in the build order, as one set, old text and new text with a line of reason each; make them on my approval and commit each amended file as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines the planner's amendment, and take each amended file through this step in turn. Then move to the next outcome.
 
 ## Ending
 
-When no outcome is left to plan, show me the docket edit and the backlog edit, then make them and commit them. Then one of two endings. If an approved outcome is held by an open question, its items and every open question stay, and the docket is left as one a later /cycle-plan runs. Otherwise the docket is finished: the backlog edit takes in every open question left, unless I drop it, and the docket's every section reads "None." Then stop.
+When no outcome is left to plan, start one builder's seat over the whole of each cycle file written or amended in this conversation, and settle each finding by amending the file as the Cycle file step's last paragraph does. Then show me the docket edit and the backlog edit, then make them and commit them. Then one of two endings. If an approved outcome is held by an open question, its items and every open question stay, and the docket is left as one a later /cycle-plan runs. Otherwise the docket is finished: the backlog edit takes in every open question left, unless I drop it, and the docket's every section reads "None." Then stop.
 
 Docket for this conversation: $ARGUMENTS
