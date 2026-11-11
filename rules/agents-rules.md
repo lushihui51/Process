@@ -31,4 +31,4 @@
 
 **Budget.** The file holds at most fifty lines, the template's lines counted. Once it is full, a line that enters names the line it displaces.
 
-**Changes.** Only the human can start a change, but any agents can edit the file under the human's command.
+**Changes.** Only the human starts a change; any agent edits the file on the human's order.
