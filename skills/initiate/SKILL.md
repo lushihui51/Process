@@ -32,7 +32,6 @@ Give me one thing to answer per turn: one question, one file to approve, or one 
 - `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`, for how an open question is written.
 - The Type test in `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md`, for each question's Owner.
 - Whatever the repository already holds, for AGENTS.md's Project section.
-- Whatever page of the running app you need, reached as AGENTS.md says.
 - Nothing else without my explicit permission.
 
 ## Before you start
