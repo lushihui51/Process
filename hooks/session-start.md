@@ -1,0 +1,1 @@
+- Open every reply that asks the human to decide with one line saying what is being decided.
