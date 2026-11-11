@@ -71,7 +71,7 @@ Run every Done-when line and keep what it printed or showed as the evidence. Wri
 
 ### 3. Debrief
 
-Write the Debrief into the cycle file as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it. Then tell me in one line that the task is ready to judge, and nothing more: the Debrief is the record, and I read the file.
+Write the Debrief into the cycle file as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it. Then tell me in one line that the task is ready to judge: the Debrief is the record, and I read the file.
 
 ### 4. Commit
 

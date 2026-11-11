@@ -2,7 +2,7 @@
 
 **Purpose.** AGENTS.md tells an agent what it must know to work in this repository that no tool enforces.
 
-**Readers.** An agent reads it at the start of every session and inside every subagent, before any other file.
+**Readers.** An agent reads it at the start of every session and inside every subagent but Claude Code's Explore and Plan, which never load it, before any other file.
 
 **Location.** One file, `AGENTS.md`, at the repository root, and none in any subdirectory.
 
