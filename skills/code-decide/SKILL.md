@@ -69,7 +69,7 @@ Apply the Type test in `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md` to each alt
 
 ## Changed PDRs
 
-- For every PDR the docket lists as superseded or deprecated, propose one per turn whether each active ADR citing it still holds; one that does not is decided here like any other.
+- For every PDR the docket lists as superseded or deprecated, take each active ADR whose Context cites it, one per turn: ask whether the code it decided still delivers the active PDRs, and where it does not, propose the code decision that does. Never propose whether an ADR is superseded or deprecated.
 
 ## Ending
 
