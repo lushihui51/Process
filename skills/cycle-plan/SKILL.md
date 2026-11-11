@@ -95,7 +95,7 @@ Before showing me a draft, sweep it. Each time the sweep's seats have reported, 
 
 Once I have approved the draft, it is final: write it to `docs/cycles/`, with its canvas where `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` calls for one, and commit it.
 
-Once the file is committed, for each cycle not yet complete it affects, as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it, sweep the file as the edits would leave it, as for a draft, then show me the edits that make both files hold in the build order, as one set, old text and new text with a line of reason each; make them on my approval and commit each amended file as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines the planner's amendment, and take each amended file through this step in turn. Then move to the next outcome.
+Once the file is committed, for each cycle not yet complete it affects, as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it, sweep the file as the edits would leave it, as for a draft, then show me the edits that make both files hold in the build order, as one set, old text and new text with a line of reason each; make them on my approval and commit each amended file, and take each amended file through this step in turn. Then move to the next outcome.
 
 ## Ending
 
