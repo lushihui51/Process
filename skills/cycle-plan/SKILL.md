@@ -99,6 +99,6 @@ Once the file is committed, for each cycle not yet complete it affects, as `${CL
 
 ## Ending
 
-When no outcome is left to plan, start one builder's seat over the whole of each cycle file written or amended in this conversation, and settle each finding as for a draft, by amending the file as the Cycle file step's last paragraph does. Then show me the docket edit and the backlog edit, then make them and commit them. Then one of two endings. If an approved outcome is held by an open question, its items and every open question stay, and the docket is left as one a later /cycle-plan runs. Otherwise the docket is finished: the backlog edit takes in every open question left, unless I drop it, and the docket's every section reads "None." Then stop.
+When no outcome is left to plan, start one builder's seat over the whole of each cycle file written or amended in this conversation, and settle each finding as for a draft, by amending the file as the Cycle file step's last paragraph does. Then show me the docket edit and the backlog edit, then make them and commit them. Then one of two endings. If an approved outcome is held by an open question, its items and every open question stay, and the docket is left as one a later /cycle-plan runs. Otherwise the docket is finished: the backlog edit takes in every open question left, unless I drop it, and the docket's every section reads "None." Then make the merge `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` gives the planner, where it gives one. Then stop.
 
 Docket for this conversation: $ARGUMENTS

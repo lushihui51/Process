@@ -11,7 +11,7 @@ Files you may write in this conversation:
 
 - Code and tests at the paths the task's Files lists, comments included
 - `docs/vocabulary.md`, when the task's Files lists it, following `${CLAUDE_PLUGIN_ROOT}/rules/vocabulary-rules.md`
-- The cycle file and its canvas, as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` allows the builder before the merge
+- The cycle file and its canvas, as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` allows the builder
 
 Give me one thing to answer per turn: one question, one path outside Files with its side effects, one alternative to a drawing, one Debrief to judge, or one block to confirm.
 
@@ -85,6 +85,6 @@ When you block, set Status to blocked and write the Debrief as the cycle rules d
 
 ## Ending
 
-After the commit, done or blocked, say in one line what you committed and which tasks now have every dependency done, then stop. The next task starts a new conversation.
+After the commit, done or blocked, make the merge `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` gives the builder, where it gives one. Then say in one line what you committed and which tasks now have every dependency done, then stop. The next task starts a new conversation.
 
 Task for this conversation: $ARGUMENTS
