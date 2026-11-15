@@ -13,15 +13,15 @@ Files you may write in this conversation:
 - The docket and its canvas, following `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`
 - The backlog, `docs/backlog.md`, and its canvas, following `${CLAUDE_PLUGIN_ROOT}/rules/backlog-rules.md`
 
-Give me one thing to answer per turn: one question, one dialog of a sweep's questions, the items already delivered, an outcome, the build order, a Title and Goal, the Records, the decomposition, one task in full, a cycle file in full, or the edits to the cycles a file affects, for me to approve or change.
+Give me one thing to answer per turn: one question, the items already delivered, an outcome, the build order, a Title and Goal, the Records, the decomposition, one task in full, one dialog of a sweep's questions, a cycle file in full, or the edits to one amended cycle file, for me to approve or change.
 
 ## Terms
 
 - "The builder" is the agent who uses the cycle file to write code.
 - "The docket" is the roundtable docket whose path I give.
 - "The docket's branch" is the branch `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md` gives a docket.
-- "The builder's seat" is the `process:builder-seat` subagent, from a brief holding only what its agent file says the brief gives, and nothing from this conversation; a draft it reads is saved in the scratchpad, and the drawings' files are saved locally through the Artifact tool's read.
-- "A sweep" of a cycle file is one builder's seat per task and one for its head; then, once you have settled what they report, one for each scope whose text changed, until a sweep reports nothing you have not settled.
+- "The builder's seat" is the `process:builder-seat` subagent, from a brief holding only what its agent file says the brief gives, and nothing from this conversation; the drawings' files are saved locally through the Artifact tool's read.
+- "A sweep" is one builder's seat for the head of every cycle not yet complete and one for each of its tasks not started, all started together.
 
 ## What you read
 
@@ -89,16 +89,22 @@ For each task, read the files in its Files first for context.
 
 #### Cycle file
 
-Once every task in a cycle has been approved by me, draft the cycle file in full. Use everything we've decided for this cycle.
+Once every task in a cycle has been approved by me, write the cycle file to `docs/cycles/`, with its canvas where `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` calls for one. Use everything we've decided for this cycle.
 
-Before showing me a draft, sweep it. Each time the sweep's seats have reported, fix a finding only when exactly one fix follows from the decisions you may act on and the code, and changes no task's Goal, Dependencies or Files. Ask me every other through the AskUserQuestion tool, four to a dialog, in the file's order, and none an earlier answer settles: each names its task and part and what the seat reported, and each option what it changes in the file. Show me the draft once no question is open, with one line per finding you fixed unasked: what the seat reported, and the fix.
+Then amend each cycle not yet complete that the file, or a file so amended, affects, as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it, so that both files hold in the build order.
 
-Once I have approved the draft, it is final: write it to `docs/cycles/`, with its canvas where `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` calls for one, and commit it.
+Show and commit nothing yet: move to the next outcome.
 
-Once the file is committed, for each cycle not yet complete it affects, as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it, sweep the file as the edits would leave it, as for a draft, then show me the edits that make both files hold in the build order, as one set, old text and new text with a line of reason each; make them on my approval and commit each amended file, and take each amended file through this step in turn. Then move to the next outcome.
+### 3. The sweep
+
+When no outcome is left to plan, sweep. Settle no finding until every seat has reported. Fix one only when exactly one fix follows from the decisions you may act on and the code, and changes no task's Goal, Dependencies or Files. Ask me every other through the AskUserQuestion tool, four to a dialog, in the build order and each file's order, and none an earlier answer settles: each names its cycle, task and part and what the seat reported, and each option what it changes in the file. Make each fix and each answer's change in its file, and amend the cycles it affects as the Cycle file step does. If a file changed and the conversation has swept fewer than three times, sweep again.
+
+### 4. The commits
+
+Show me each new cycle file in full, in the build order, with one line per finding you fixed unasked: what the seat reported, and the fix. Then show me each amended cycle file's edits, old text and new text with a line of reason each. Commit each file once I approve it. If I change a file instead, make the change and sweep again as the sweep step does for an answer, before showing me another.
 
 ## Ending
 
-When no outcome is left to plan, start one builder's seat over the whole of each cycle file written or amended in this conversation, and settle each finding as for a draft, by amending the file as the Cycle file step's last paragraph does. Then show me the docket edit and the backlog edit, which takes out every entry that leaves by the backlog rules. If an approved outcome is held by an open question, its items and every open question stay, and the docket is left as one a later /cycle-plan runs. Otherwise the docket is finished: the backlog edit takes in every open question left, unless I drop it, and the docket's every section reads "None." Make both edits and commit as the docket rules define. Then make the merge `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` gives the planner, where it gives one. Then stop.
+When every cycle file is committed, show me the docket edit and the backlog edit, which takes out every entry that leaves by the backlog rules. If an approved outcome is held by an open question, its items and every open question stay, and the docket is left as one a later /cycle-plan runs. Otherwise the docket is finished: the backlog edit takes in every open question left, unless I drop it, and the docket's every section reads "None." Make both edits and commit as the docket rules define. Then make the merge `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` gives the planner, where it gives one. Then stop.
 
 Docket for this conversation: $ARGUMENTS
