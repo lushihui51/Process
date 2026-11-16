@@ -28,9 +28,9 @@
 
 **Sections.** Title, Status, Context, Decision, Alternatives considered, Consequences, in that order.
 
-**Title.** A short noun phrase naming the option chosen and what it was chosen for.
+**Title.** A noun phrase of at most eight words naming the option chosen and what it was chosen for.
 
-**Name.** `NNN-<slug>.md` in the type's folder, numbered from 001 in the type's own sequence, a new record one above the highest the folder has ever held on any branch, read after `git fetch`, never reused; the slug is taken from the title.
+**Name.** `NNN-<slug>.md` in the type's folder, numbered from 001 in the type's own sequence, a new record one above the highest the folder has ever held on any branch, read after `git fetch`, never reused; the slug is the title in lowercase ASCII words joined by hyphens.
 
 **Status.** Status holds a state and record pointers, nothing else. The states are "Active"; "Superseded by" followed by the replacing record or records; and "Deprecated by" followed by the record that records the change of context that dropped the decision, or a few words on the cause when no record holds it.
 
@@ -54,7 +54,7 @@
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
 | Records               | A decision about how the app is built                                                                                                                                           | A decision about what the app does for its user                                        |
 | Reader                | A future developer                                                                                                                                                              | A future product owner who knows the app as its user                                   |
-| Lives in              | `docs/adrs/`, titled "ADR NNN: noun phrase"                                                                                                                                     | `docs/pdrs/`, titled "PDR NNN: noun phrase"                                            |
+| Lives in              | `docs/adrs/`, with the title line `# ADR NNN: <title>`                                                                                                                          | `docs/pdrs/`, with the title line `# PDR NNN: <title>`                                 |
 | Significance currency | Stored data that would need migrating, code beyond its own module that relies on it, dependencies to replace, and anything that would break silently if the reversal went wrong | A change in how the app is used, what purpose it serves, or what the user gets from it |
 | Forces in Context     | Facts about the code, the data, the dependencies, and the PDRs whose behaviour it must deliver                                                                                  | Facts about how the app is used and what its user needs                                |
 | May cite              | ADRs, and PDRs                                                                                                                                                                  | PDRs only                                                                              |
