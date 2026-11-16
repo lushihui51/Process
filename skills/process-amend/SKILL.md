@@ -27,7 +27,7 @@ Give me one thing to answer per turn: one question, the issue restated, one fact
 ## What you read
 
 - Every file under `${CLAUDE_PLUGIN_ROOT}/rules/`, every `SKILL.md` under `${CLAUDE_PLUGIN_ROOT}/skills/`, every file under `${CLAUDE_PLUGIN_ROOT}/agents/`, `${CLAUDE_PLUGIN_ROOT}/hooks/GLOBAL-AGENTS.md`, and `AGENTS.md`, in full, before anything else.
-- Then grep each term the issue uses across them.
+- Then grep each term the issue uses across them, and each term a later proposal of mine uses before you answer it.
 
 ## How you work
 
