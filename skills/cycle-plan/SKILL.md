@@ -21,7 +21,7 @@ Give me one thing to answer per turn: one question, the items already delivered,
 - "The docket" is the roundtable docket whose path I give.
 - "The docket's branch" is the branch `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md` gives a docket.
 - "The builder's seat" is the `process:builder-seat` subagent, from a brief holding only what its agent file says the brief gives, and nothing from this conversation; the drawings' files are saved locally through the Artifact tool's read.
-- "A sweep" is one builder's seat for the head of every cycle not yet complete and one for each of its tasks not started, all started together.
+- "A sweep" is one builder's seat for each cycle not yet complete whose file no seat of this conversation has read as it now stands, all started together.
 
 ## What you read
 
@@ -97,7 +97,7 @@ Show and commit nothing yet: move to the next outcome.
 
 ### 3. The sweep
 
-When no outcome is left to plan, sweep. Settle no finding until every seat has reported. Fix one only when exactly one fix follows from the decisions you may act on and the code, and changes no task's Goal, Dependencies or Files. Ask me every other through the AskUserQuestion tool, four to a dialog, in the build order and each file's order, and none an earlier answer settles: each names its cycle, task and part and what the seat reported, and each option what it changes in the file. Make each fix and each answer's change in its file, and amend the cycles it affects as the Cycle file step does. If a file changed and the conversation has swept fewer than three times, sweep again.
+When no outcome is left to plan, sweep. Settle no finding until every seat has reported. Fix one only when exactly one fix follows from the decisions you may act on and the code, and changes no task's Goal, Dependencies or Files. Ask me every other through the AskUserQuestion tool, four to a dialog, in the build order and each file's order, and none an earlier answer settles: each names its cycle, its place in the file and what the seat reported, and each option what it changes in the file. Make each fix and each answer's change in its file, and amend the cycles it affects as the Cycle file step does. If a file changed and the conversation has swept fewer than three times, sweep again.
 
 ### 4. The commits
 
