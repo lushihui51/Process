@@ -50,9 +50,11 @@ The final decision on the triage is mine.
 
 Once I approve the triage, take the rows one at a time, in the table's order, and settle each with me before the next. Open each row with a one-line summary of the decision, then why it is record level or a lesser decision, in a sentence or two.
 
-When you propose the fates of the ADRs a row affects, take one turn for each ADR you propose to touch, then one turn listing every ADR you propose to leave untouched. For every ADR, touched or untouched, show a table with one row per sentence of its Decision and three columns: "Line, as written", the sentence quoted word for word, or "(new)" and the sentence for a line the replacement would add; "Fate", one of kept, changed, dropped or added, with the new wording for a changed line; and "Cause", the docket decision that forces the fate, by label, with one sentence on how, or for a kept line why nothing on the docket changes it.
+When you propose the fates of the ADRs a row affects, take one turn for each ADR you propose to touch, then one turn listing every ADR you propose to leave untouched. For every ADR, touched or untouched, show a table with one row per sentence of its Decision and three columns: "Line, as written", the sentence quoted word for word; "Fate", kept or changed; and "Cause", the docket decision that changes the line, by label, with one sentence on how, or for a kept line why nothing on the docket changes it.
 
 Before you show me an ADR draft, check the draft against the whole of `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md`, line by line, and fix every rule the draft breaks; I see only the checked draft.
+
+Beside each draft, tell me for each sentence of its Decision the nearest wider and the nearest more specific wording, and how each fails the Decision's tests in record-rules.md. Beside the draft of an ADR that supersedes another or is edited in place, tell me for each kept line of the old Decision which draft covers it, or that a lesser decision carries it, or that it is dropped.
 
 #### For a proposed ADR
 
@@ -82,7 +84,7 @@ Or, the proposed ADR or lesser decision needs rethinking: with my approval, put 
 
 For every ADR to be superseded or deprecated, list the active ADRs citing it; each one joins the affected ADRs.
 
-Once the fate of every affected ADR has been settled, draft the proposed ADR, where the row proposes one, and any new ADR we've decided on adding, one by one. For a decision built before its record, date it and each candidate citation from git history, and keep only the citations older than the decision. Nothing is written until I've approved. Never draft an ADR on a decision that needs an open question's answer. A proposed lesser decision stays on the docket as a lesser decision or is dropped, depending on my verdict.
+Once the fate of every affected ADR has been settled, draft the proposed ADR, where the row proposes one, any new ADR we've decided on adding, and each ADR edited in place, one by one. For a decision built before its record, date it and each candidate citation from git history, and keep only the citations older than the decision. Nothing is written until I've approved. Never draft an ADR on a decision that needs an open question's answer. A proposed lesser decision stays on the docket as a lesser decision or is dropped, depending on my verdict.
 
 Once all new ADRs are written, with my go-ahead mark any existing ADR superseded or deprecated as concluded and make the in-place edits; a decision moved below record level becomes a lesser decision.
 

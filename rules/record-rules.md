@@ -16,9 +16,9 @@
 
 ## Supersession
 
-**All or nothing.** A record is only ever fully active, fully superseded or fully deprecated. A later record that changes any part of its Decision, or makes one decision with it by Grouping, restates the whole decision and supersedes it; one that does neither leaves it untouched. A rename changes a Decision only when the concept renamed changes too. Once on main, a record is never edited again but to mark its Status superseded or deprecated; until then it is edited in place instead of superseded.
+**All or nothing.** A record is only ever fully active, fully superseded or fully deprecated. A later record that changes any part of its Decision, or makes one decision with it by Grouping, supersedes it; one that does neither leaves it untouched. A rename changes a Decision only when the concept renamed changes too. Once on main, a record is never edited again but to mark its Status superseded or deprecated; until then it is edited in place instead of superseded.
 
-**The replacing record.** When a record is superseded, what replaces it is triaged as a new decision. It becomes one record, several records, or no record. Significance is judged on the decision as it now stands, never on the size of the change. A superseding record states what was replaced and why.
+**The replacing record.** When a record is superseded, its whole decision as it now stands is triaged and written as a new decision. It becomes one record, several records, or no record. Significance is judged on that decision, never on the size of the change. A superseding record states what was replaced and why.
 
 **The old record.** The old record is marked Superseded by the record or records that replace it, or Deprecated when none does. A superseded or deprecated record stays in its folder with its Status pointer.
 
@@ -36,7 +36,7 @@
 
 **Context.** Context states the forces the decision answers and the tension between them, as facts in value-neutral language. It says why a decision is needed and describes the situation in detail: the constraints and the clearances that make the decision and its alternatives possible. For a decision built before its record is written, Context holds only facts that held then and still hold, and cites no record younger than the decision. State only what is; what an alternative would make true is written with "would", or left to Alternatives considered. The test for a sentence is that a reader who would have chosen a rejected alternative must still agree it is true.
 
-**Decision.** The Decision is written in full sentences, active voice, "We will". It states what was decided at the level the record stands or falls by. The test for a sentence is that changing what it says would be worth superseding the record. A sentence that fails it lives below the record, never in it.
+**Decision.** The Decision is written in full sentences, active voice, "We will". It answers every force the Context states and decides nothing more. The test for the whole is that the app cannot keep every sentence and leave a force unanswered. The test for a sentence is that the app cannot break it and still answer every force; a sentence that fails is widened or cut, and what it loses lives below the record, never in it.
 
 **Alternatives considered.** One subsection per rejected alternative to a sentence of the Decision, as concise as possible: the alternative and why it was rejected.
 
