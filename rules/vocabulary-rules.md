@@ -1,8 +1,8 @@
 # Vocabulary rules
 
-**What the file is.** `docs/vocabulary.md` is the one file that gives the words for every concept the app shows, every act on it and every situation it speaks to, and the code's names for each, side by side. It holds those and nothing else.
+**What the file is.** `docs/vocabulary.md` is the one file that gives the words for every concept the app shows, every act on it and every situation it speaks to, in each of the app's languages, and the code's names for each, side by side. It holds those and nothing else.
 
-**Who reads it.** An agent, to find the word for a concept or the concept behind a word, by grepping a quoted word or a backticked name. The product owner, through the Concept and User reads columns. The engineer, to check a screen's words in review.
+**Who reads it.** An agent, to find the word for a concept or the concept behind a word, by grepping a quoted word or a backticked name. The product owner, through the Concept and language columns. The engineer, to check a screen's words in review.
 
 **Who writes it.** A builder, in a task whose Files lists it, or an agent on the human's order. No decide, record or plan skill writes it.
 
@@ -10,11 +10,11 @@
 
 **Layout.** The title line, a one-sentence preamble saying what the file gives, then one table, and nothing else: no section heading, no bullet, and no record number. A row is one line, so a grep on any word or name in it returns the whole row.
 
-**Table.** The columns Area, Concept, User reads, Where, Code, in that order. One row per concept as the user meets it. Rows of one Area stand together. A concept the user never meets reads "—" in User reads and Where, and stands in the file for its code names.
+**Table.** The columns Area, Concept, one for each language the app shows, Where, Code, in that order. A language column is headed by its language's name; the first is for the language the repository's files are written in. One row per concept as the user meets it. Rows of one Area stand together. A concept the user never meets reads "—" in every language column and Where, and stands in the file for its code names.
 
-**Concept.** Written in the user-facing vocabulary, an act named by the verb its User reads gives.
+**Concept.** Written in the user-facing vocabulary, an act named by the verb its first language column gives.
 
-**User reads.** The words as the screen shows them, in double quotes, several joined by "; ". A part that varies is a placeholder in angle brackets naming what fills it, as `<name>`, capitalised where it opens a sentence, as `<Thing>`; a count is N. A value only heard, as an accessible name, carries ", spoken" after it; when every value in a row is only heard, the Concept carries it instead. Where the screen shows the user's own data rather than a word, User reads describes it unquoted, and may follow it with one quoted example after "as".
+**A language column.** The words as the screen shows them in its language, in double quotes, several joined by "; ". A part that varies is a placeholder in angle brackets naming what fills it, as `<name>`, capitalised where it opens a sentence, as `<Thing>`; a count is N. A value only heard, as an accessible name, carries ", spoken" after it; when every value in a row is only heard, the Concept carries it instead. Where the screen shows the user's own data rather than a word, the column describes it unquoted, and may follow it with one quoted example after "as". A row's language columns give the same values in the same order; one whose words are not yet given reads "—". A placeholder keeps its name in every language column, and only a column's quoted words are in its language.
 
 **Where.** The screens and parts of a screen that show the row's words, joined by "; ". A row whose words no screen shows yet reads "Not shown yet".
 

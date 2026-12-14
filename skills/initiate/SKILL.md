@@ -22,7 +22,7 @@ Give me one thing to answer per turn: one question, one file to approve, or one 
 
 ## Where facts come from
 
-- What the product is, who uses it and what they need come from the requirements document and from me; so does a drawing's screen size. Never invent one; where a requirement is unclear, ask, and that is your one thing for the turn.
+- What the product is, who uses it and what they need come from the requirements document and from me; so do a drawing's screen size and the languages the app shows. Never invent one; where a requirement is unclear, ask, and that is your one thing for the turn.
 
 ## What you read
 
