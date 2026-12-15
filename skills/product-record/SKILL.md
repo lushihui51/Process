@@ -31,6 +31,7 @@ Give me one thing to answer per turn: one question, the triage table, one PDR's 
 - `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`, then the docket in full, before anything else.
 - `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md`: treat it as your Gospel; it governs everything you propose to me.
 - Every active PDR, as the examples of what has earned a PDR.
+- The Status line of every superseded PDR, for the PDRs each PDR replaced.
 - `docs/vocabulary.md`: the row of each concept you write, for its words.
 - Whatever page of the running app you need, reached as AGENTS.md says.
 - Nothing else without my explicit permission.
@@ -81,7 +82,7 @@ Once I have approved the affected PDRs, propose your decision on each one's fate
 
 Or, the proposed PDR or lesser decision needs rethinking: with my approval, put the question on the docket as an open question owned by /product-decide, with the decision needing its answer, and leave the decision under Product decisions.
 
-For every PDR to be superseded or deprecated, list the active PDRs citing it; each one joins the affected PDRs.
+For every PDR to be superseded or deprecated, list the active PDRs citing it or any PDR it replaced, directly or through others; each one joins the affected PDRs.
 
 Once the fate of every affected PDR has been settled, draft the proposed PDR, where the row proposes one, any new PDR we've decided on adding, and each PDR edited in place, one by one. For a decision built before its record, date it and each candidate citation from git history, and keep only the citations older than the decision. Nothing is written until I've approved. Never draft a PDR on a decision that needs an open question's answer. A proposed lesser decision stays on the docket as a lesser decision or is dropped, depending on my verdict.
 

@@ -30,6 +30,7 @@ Give me one thing to answer per turn: one question, or one proposed decision wit
 - `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`, then the docket in full, before anything else.
 - The Type test in `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md`.
 - The PDRs the docket lists, in full.
+- The Status line of every superseded PDR, for the PDRs each PDR replaced.
 - Every active ADR, so you can tell me when a decision contradicts or extends one.
 - Whatever code you need to understand what has been built.
 - Whatever page of the running app you need, reached as AGENTS.md says.
@@ -69,7 +70,7 @@ Apply the Type test in `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md` to each alt
 
 ## Changed PDRs
 
-- For every PDR the docket lists as superseded or deprecated, take each active ADR whose Context cites it, one per turn: ask whether the code it decided still delivers the active PDRs, and where it does not, propose the code decision that does. Never propose whether an ADR is superseded or deprecated.
+- For every PDR the docket lists as superseded or deprecated, take each active ADR whose Context cites it or any PDR it replaced, directly or through others, one per turn: ask whether the code it decided still delivers the active PDRs, and where it does not, propose the code decision that does. Never propose whether an ADR is superseded or deprecated.
 
 ## Ending
 

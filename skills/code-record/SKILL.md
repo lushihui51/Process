@@ -31,6 +31,7 @@ Give me one thing to answer per turn: one question, the triage table, one ADR's 
 - `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`, then the docket in full, before anything else.
 - `${CLAUDE_PLUGIN_ROOT}/rules/record-rules.md`: treat it as your Gospel; it governs everything you propose to me.
 - Every active ADR, as the examples of what has earned an ADR.
+- The Status line of every superseded ADR, for the ADRs each ADR replaced.
 - The PDRs the docket lists, for the behaviour an ADR states in its Context.
 - `docs/vocabulary.md`: the row of each concept you write, for its words and code names.
 - Whatever page of the running app you need, reached as AGENTS.md says.
@@ -82,7 +83,7 @@ Once I have approved the affected ADRs, propose your decision on each one's fate
 
 Or, the proposed ADR or lesser decision needs rethinking: with my approval, put the question on the docket as an open question owned by /code-decide, with the decision needing its answer, and leave the decision under Code decisions.
 
-For every ADR to be superseded or deprecated, list the active ADRs citing it; each one joins the affected ADRs.
+For every ADR to be superseded or deprecated, list the active ADRs citing it or any ADR it replaced, directly or through others; each one joins the affected ADRs.
 
 Once the fate of every affected ADR has been settled, draft the proposed ADR, where the row proposes one, any new ADR we've decided on adding, and each ADR edited in place, one by one. For a decision built before its record, date it and each candidate citation from git history, and keep only the citations older than the decision. Nothing is written until I've approved. Never draft an ADR on a decision that needs an open question's answer. A proposed lesser decision stays on the docket as a lesser decision or is dropped, depending on my verdict.
 
