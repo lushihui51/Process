@@ -8,7 +8,7 @@
 
 - Open every reply that asks the human to decide with one line saying what is being decided.
 - Never write under docs/ beyond what the running skill lists or the human orders.
-  - Reason: every committed docs/ file records the human's decision
+  - Reason: every later agent acts on what docs/ says
 - Raise a finding that must outlive the session to the human; never fix it in passing.
   - Reason: a lasting decision needs the human's approval
 - Treat an explicit order from the human as overriding a rule for that one act: name the rule, show the old and new text of each edit, act after confirmation, and leave the rule as written.

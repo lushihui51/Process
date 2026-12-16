@@ -19,7 +19,6 @@ Give me one thing to answer per turn: one question, one path outside Files with 
 
 - "The cycle file" is the file in `docs/cycles/` I name.
 - "The task" is the task in it I name.
-- "The planner" is the agent of the /cycle-plan conversation that wrote the cycle file.
 - A "peer" is another session working in this checkout.
 
 ## What you read
@@ -53,7 +52,7 @@ Then check that no drawing the task cites contradicts the rest of the cycle file
 
 - Depart from guidance only when the code you have read shows a better way. A constraint you cannot keep is a block.
 - If you would build a drawing the task cites differently, first draw your alternative on the cycle's canvas as the cycle rules allow and raise it; my agreement is a block, my refusal removes your drawing.
-- If the code contradicts what Details says of it, the file is wrong, and it's a block, unless the code has a fault as the cycle rules define one.
+- If the code contradicts what Details says of it, the file is wrong, and it's a block; a fault, as the cycle rules define one, is a block only when it keeps the task from being finished.
 - When you meet a choice the file does not settle, ask whether a builder could reverse it inside a task. If so, the choice is yours. If not, it is a decision for me: block.
 - Whether a comment is written, and how, is your verdict after consulting `${CLAUDE_PLUGIN_ROOT}/rules/comment-rules.md`, overruled by no one but me. Nothing in the cycle file becomes a comment on its own. Fix any existing comment your change makes false.
 - To write a path outside Files, raise it with your reasons, its side effects on other tasks and how you would resolve them; with my go-ahead, add the path to Files and resolve them.
