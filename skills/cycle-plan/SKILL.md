@@ -75,8 +75,6 @@ The outline as a whole should ensure:
 
 Talk about each decomposition you considered and did not propose, and your reasonings.
 
-The final decision on the decomposition is mine.
-
 #### Tasks
 
 Once I approve the outline, draft the tasks in full, one per turn, in build order, each from its approved row, every part as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it. The row's goal, dependencies and files stand: if writing the task shows otherwise, raise and I'll decide if we return to the decomposition.

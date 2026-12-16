@@ -44,8 +44,6 @@ First, propose one triage for every Product decision on the docket, as a table: 
 
 In addition, talk about each grouping or split you considered and did not propose, and why.
 
-The final decision on the triage is mine.
-
 ### 2. The pass
 
 Once I approve the triage, take the rows one at a time, in the table's order, and settle each with me before the next. Open each row with a one-line summary of the decision, then why it is record level or a lesser decision, in a sentence or two.

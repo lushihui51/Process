@@ -71,13 +71,13 @@ Run every Done-when line and keep what it printed or showed as the evidence. Wri
 
 ### 3. Debrief
 
-Write the Debrief into the cycle file as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it. Then tell me in one line that the task is ready to judge: the Debrief is the record, and I read the file.
+Write the Debrief into the cycle file as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines it. Then tell me in one line that the task is ready to judge.
 
 ### 4. Commit
 
 Set Status to done and commit as `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` defines a task's commit, only after I approve.
 
-If I ask for changes instead: go through Build, Verify and Debrief again, and say ready. Repeat until my explicit approval to commit.
+If I ask for changes instead: go through Build, Verify and Debrief again.
 
 ### Blocking
 
