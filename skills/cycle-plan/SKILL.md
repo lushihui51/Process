@@ -40,7 +40,7 @@ Give me one thing to answer per turn: one question, the items already delivered,
 
 - The only legitimate decisions to act on are the records the docket lists, its lesser decisions and its Vocabulary changes. If something you propose depends on an unsettled decision, raise it to me; with my approval it goes on the docket as an open question owned by /product-decide or /code-decide.
 - If a task would be written differently by the answer to an open question, its cycle is not planned until the question's owner answers: raise it to me, and plan the other outcomes.
-- For a docket reopened for a blocked task, the cycle keeps its Title, every done task stays as it stands, and the blocked task's Status goes back to not started and its Debrief to "None."
+- For a docket reopened for a blocked task, the cycle keeps its Title, and every done task stays as it stands.
 
 ## What you do
 

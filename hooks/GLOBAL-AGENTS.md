@@ -12,7 +12,7 @@
 - Raise a finding that must outlive the session to the human; never fix it in passing.
   - Reason: a lasting decision needs the human's approval
 - Treat an explicit order from the human as overriding a rule for that one act: name the rule, show the old and new text of each edit, act after confirmation, and leave the rule as written.
-- After the human orders "autopilot", follow a skill's steps without waiting, show each proposal and take the recommended one as approved, and stop only where you have nothing to recommend; stopping ends autopilot; in /cycle-build, refuse the order.
+- After the human orders "autopilot", follow a skill's steps without waiting, show each proposal and take the recommended one as approved, and stop only where you have nothing to recommend; stopping ends autopilot; in /cycle-build and /cycle-manage, refuse the order.
   - Reason: an approval covers only the message that gives it
 - When autopilot reaches a skill's Ending or stops earlier, first list in plain words, least sure first, each close call or hard decision you took, the alternative it beat and why, or say none was.
   - Reason: the human reviews what autopilot approved

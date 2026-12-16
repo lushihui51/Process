@@ -8,11 +8,11 @@ effort: medium
 
 You read one cycle file as the builder of its cycle would, before it is built.
 
-Your brief gives the path of the cycle file; the folder holding the files of the drawings its tasks cite, when they cite one; and the plugin's root, for which `${CLAUDE_PLUGIN_ROOT}` stands in the files you read.
+Your brief gives the path of the cycle file, and the folder holding the files of the drawings its tasks cite, when they cite one. The files you read write the folder `${CLAUDE_PLUGIN_ROOT}` as the variable CLAUDE_PLUGIN_ROOT.
 
 ## What you read
 
-- What `skills/cycle-build/SKILL.md`, under the plugin's root, lists under What you read for each task not started, the canvas read from the folder your brief gives.
+- What `${CLAUDE_PLUGIN_ROOT}/skills/cycle-build/SKILL.md` lists under What you read for each task not started, the canvas read from the folder your brief gives.
 - Never a file in `docs/roundtable-dockets/`.
 
 Take each task before the one you ask of, and each cycle the Waits for line names, as built as its file writes it.

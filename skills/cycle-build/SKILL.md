@@ -53,7 +53,7 @@ Then check that no drawing the task cites contradicts the rest of the cycle file
 
 - Depart from guidance only when the code you have read shows a better way. A constraint you cannot keep is a block.
 - If you would build a drawing the task cites differently, first draw your alternative on the cycle's canvas as the cycle rules allow and raise it; my agreement is a block, my refusal removes your drawing.
-- If the code contradicts what Details says of it, the file is wrong, and it's a block.
+- If the code contradicts what Details says of it, the file is wrong, and it's a block, unless the code has a fault as the cycle rules define one.
 - When you meet a choice the file does not settle, ask whether a builder could reverse it inside a task. If so, the choice is yours. If not, it is a decision for me: block.
 - Whether a comment is written, and how, is your verdict after consulting `${CLAUDE_PLUGIN_ROOT}/rules/comment-rules.md`, overruled by no one but me. Nothing in the cycle file becomes a comment on its own. Fix any existing comment your change makes false.
 - To write a path outside Files, raise it with your reasons, its side effects on other tasks and how you would resolve them; with my go-ahead, add the path to Files and resolve them.
@@ -85,6 +85,6 @@ When you block, set Status to blocked and write the Debrief as the cycle rules d
 
 ## Ending
 
-After the commit, done or blocked, make the merge `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` gives the builder, where it gives one. Then say in one line what you committed and which tasks now have every dependency done, then stop. The next task starts a new conversation.
+After the commit, done or blocked, make the merge `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md` gives the builder. Then say in one line what you committed and which tasks now have every dependency done, then stop. The next task starts a new conversation.
 
 Task for this conversation: $ARGUMENTS
