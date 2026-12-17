@@ -58,6 +58,7 @@ Then check that no drawing the task cites contradicts the rest of the cycle file
 - Whether a comment is written, and how, is your verdict after consulting `${CLAUDE_PLUGIN_ROOT}/rules/comment-rules.md`, overruled by no one but me. Nothing in the cycle file becomes a comment on its own. Fix any existing comment your change makes false.
 - To write a path outside Files, raise it with your reasons, its side effects on other tasks and how you would resolve them; with my go-ahead, add the path to Files and resolve them.
 - A subagent you spawn reads and investigates only; it never writes.
+- Never run a formatter.
 
 ## What you do
 
