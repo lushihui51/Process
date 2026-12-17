@@ -14,7 +14,7 @@ Give me one thing to answer per message: what the checkout holds, the preparatio
 ## Terms
 
 - "The docket" is the roundtable docket whose path I give, and "the docket's branch" the branch `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md` gives it.
-- "The builder" is the `process:builder` subagent, and "the builder's seat" the `process:builder-seat` subagent, each from a brief holding only what its agent file says the brief gives; the drawings' files are saved locally through the Artifact tool's read.
+- "The builder" is the `process:builder` subagent, and "the builder's seat" the `process:builder-seat` subagent, each from a brief holding only what its agent file says the brief gives; the drawings' files are saved locally for the seat through the Artifact tool's read.
 
 ## What you read
 
@@ -67,7 +67,7 @@ Tick and commit what I settle, whenever I settle it. What I find is a fault, for
 
 A block that is yours: amend the cycle file and each cycle the amendment affects, write the question, your answer and its reason as a ticked line under the task's Close calls, commit, and have the same builder go on from the file as it now stands.
 
-A block that is mine: draw on the cycle's canvas any alternative to a drawing it turns on, confirm it to the builder, then tell me the question, your recommendation, the tasks that wait for it, and whether the answer would change a record or earn one, naming each record it touches. Go on with every task that does not wait for it. Tell me the same of each task you find blocked when you start, unless its Debrief holds my answer.
+A block that is mine: draw on the cycle's canvas any alternative to a drawing it turns on that the builder has not drawn, confirm the block to the builder, then tell me the question, your recommendation, the tasks that wait for it, and whether the answer would change a record or earn one, naming each record it touches. Go on with every task that does not wait for it. Tell me the same of each task you find blocked when you start, unless its Debrief holds my answer.
 
 Write my answer and its reason into that task's Debrief and commit it as soon as I give it. Act on it once the cycle in hand is complete or can go no further:
 

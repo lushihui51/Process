@@ -1,7 +1,7 @@
 ---
 name: cycle-build
 description: Building conversation — build one task of a cycle file, verify it, and debrief
-disable-model-invocation: true
+when_to_use: Only when you are the `process:builder` subagent.
 argument-hint: path of the cycle file, and the task number
 ---
 
