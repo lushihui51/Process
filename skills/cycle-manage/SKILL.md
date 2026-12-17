@@ -21,6 +21,7 @@ Give me one thing to answer per message: what the checkout holds, the preparatio
 - `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md`, in full, before anything else.
 - `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`, for the docket's branch and the form of a canvas.
 - `${CLAUDE_PLUGIN_ROOT}/skills/cycle-build/SKILL.md`, for what a builder gives you and waits for.
+- `${CLAUDE_PLUGIN_ROOT}/rules/test-rules.md`, for when a test is called for, changed or removed.
 - `${CLAUDE_PLUGIN_ROOT}/agents/builder.md` and `${CLAUDE_PLUGIN_ROOT}/agents/builder-seat.md`, for what each brief holds.
 - The file of every cycle not yet complete on the docket's branch, in full, and each record it lists.
 - The Close calls of every complete cycle the docket's branch holds and main does not.
@@ -58,7 +59,7 @@ Take one cycle at a time, the lowest-numbered whose Waits for line names only co
 
 ### 2. Judge
 
-When a builder says its task is ready, check the Debrief's evidence against the task's Goal and each Done-when line, then go through its close calls; read code, open the app or run a check again only where one of them leaves a doubt. Send the task back for whatever does not hold. Tick each doubt you may settle, never a choice a person using the app could notice. Then approve the commit; a line left to me never holds it. Once the commit is made, tell me each check it leaves only me to make, and go on as Build allows. When I ask to make one, tell me once the task in hand is finished, and start no other until I give the result.
+When a builder says its task is ready, check the Debrief's evidence against the task's Goal and each Done-when line, and the tests the Debrief reports against the test rules, then go through its close calls; read code, open the app or run a check again only where one of them leaves a doubt. Send the task back for whatever does not hold. Tick each doubt you may settle, never a choice a person using the app could notice. Then approve the commit; a line left to me never holds it. Once the commit is made, tell me each check it leaves only me to make, and go on as Build allows. When I ask to make one, tell me once the task in hand is finished, and start no other until I give the result.
 
 Tick and commit what I settle, whenever I settle it. What I find is a fault, for a repair cycle, or a new decision, for a docket or /dogfood: say which.
 

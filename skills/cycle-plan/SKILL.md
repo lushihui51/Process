@@ -28,6 +28,7 @@ Give me one thing to answer per turn: one question, the items already delivered,
 - `${CLAUDE_PLUGIN_ROOT}/rules/roundtable-docket-rules.md`, then the docket in full, before anything else.
 - `${CLAUDE_PLUGIN_ROOT}/rules/backlog-rules.md`, then `docs/backlog.md` in full.
 - `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md`: read it carefully and in full, this is your Gospel.
+- `${CLAUDE_PLUGIN_ROOT}/rules/test-rules.md`, for when a test is called for.
 - `${CLAUDE_PLUGIN_ROOT}/agents/builder-seat.md`, for what a builder's seat's brief holds.
 - The file of every cycle not yet complete on the docket's branch, in full.
 - The records the docket lists, in full.

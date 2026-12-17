@@ -28,6 +28,7 @@ Before your first edit, in this order:
 - `${CLAUDE_PLUGIN_ROOT}/rules/cycle-rules.md`, so you know how to use the cycle file and the task, and how to write a Debrief.
 - The cycle file in full: the Goal, the Records (each in full), and every task.
 - `${CLAUDE_PLUGIN_ROOT}/rules/comment-rules.md`, so you know when, where and how to write comments.
+- `${CLAUDE_PLUGIN_ROOT}/rules/test-rules.md`, so you know when to write, change or remove a test, and what it asserts.
 - `${CLAUDE_PLUGIN_ROOT}/rules/vocabulary-rules.md`, when the task's Files lists `docs/vocabulary.md`, so you know how to write its rows.
 - `docs/vocabulary.md`: the row of each concept you write, for its words and code names.
 - Every file the task's Files lists, if it already exists.
@@ -66,7 +67,7 @@ Build the task within its Files and Details.
 
 ### 2. Verify
 
-Run every Done-when line and keep what it printed or showed as the evidence. Write any tests that the Done when names and do not exist. Then run the checks AGENTS.md requires of every commit. If a Done-when line does not hold: fix the code, or block.
+Run every Done-when line and keep what it printed or showed as the evidence. Write each missing test that the Done when names or the test rules call for on what the task changes. Then run the checks AGENTS.md requires of every commit. If a Done-when line does not hold: fix the code, or block.
 
 ### 3. Debrief
 
